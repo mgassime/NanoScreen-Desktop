@@ -6,7 +6,7 @@ Start with a practice project. You can try the full decision process without ope
 
 ## Open NanoScreen on Windows
 
-1. [Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip). You can [verify the ZIP checksum](../SUPPORT.md#verify-your-download) before extracting the files.
+1. [Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip). You can [verify the ZIP checksum](../SUPPORT.md#verify-your-download) before extracting the files.
 2. Right-click **NanoScreen-Windows.zip** in File Explorer and choose **Extract All**. Select a new writable folder outside any live cloud sync folder.
 3. Open the extracted folder and run **NanoScreen.exe**. Leave the `_internal` folder next to it. The packaged app includes its Python runtime.
 4. Chrome or your default browser opens a local page. Keep the console window open while working. Use **Quit** in NanoScreen when finished.
@@ -15,7 +15,7 @@ Start with a practice project. You can try the full decision process without ope
 
 ## Practice with eight fictional records
 
-[Download the practice CSV](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/examples/NanoScreen-Practice.csv) or [preview the records](../examples/NanoScreen-Practice.csv). All records and identifiers are fictional. Keep them separate from real evidence.
+[Download the practice CSV](https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv) or [preview the records](../examples/NanoScreen-Practice.csv). All records and identifiers are fictional. Keep them separate from real evidence.
 
 1. Select **Continue as guest** and choose **New project**. Name it *Screening practice*.
 2. Use this example eligibility rule. Include original studies of breast cancer awareness or screening among women in Yemen. Exclude unrelated conditions. Mark unclear populations for further review.

@@ -4,7 +4,7 @@
 
 | What you see | What to check |
 | --- | --- |
-| No executable after download | [Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip), right-click the ZIP and select **Extract All**. Open the extracted folder to find **NanoScreen.exe** and `_internal` together. |
+| No executable after download | [Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip), right-click the ZIP and select **Extract All**. Open the extracted folder to find **NanoScreen.exe** and `_internal` together. |
 | A missing file or runtime error | Extract the whole ZIP again into a fresh folder. Keep **NanoScreen.exe** and **_internal** together. Check whether your organization's security software has restricted the app. |
 | The browser cannot connect | Launch **NanoScreen.exe** and leave the console open. Use the window it opens. An old bookmarked local address may have expired. |
 | A project appears missing | Check your local profile and the installation folder you used. Leave the old files in place and follow the [backup and update guide](docs/Privacy-and-updates.md). |
@@ -13,7 +13,7 @@
 
 ## Verify your download
 
-The SHA-256 checksum for [NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip) from NanoScreen Desktop 4.2 (13,978,300 bytes) is
+The SHA-256 checksum for [NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip) from NanoScreen Desktop 4.2 (13,978,300 bytes) is
 
 ```text
 295685a717865951575b434bf83a7fc7621eb51d224bf1a56d183a85e64b361b

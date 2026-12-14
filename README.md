@@ -9,19 +9,19 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip"><img src="assets/windows.svg" width="284" alt="Download NanoScreen for Windows (ZIP)"></a>
+  <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip"><img src="assets/windows.svg" width="284" alt="Download NanoScreen for Windows (ZIP)"></a>
 </p>
 
 <p align="center">
   <a href="docs/Quick-start.md">Quick start</a> &nbsp; · &nbsp;
-  <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/examples/NanoScreen-Practice.csv">Practice CSV</a> &nbsp; · &nbsp;
+  <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">Practice CSV</a> &nbsp; · &nbsp;
   <a href="https://github.com/mgassime/NanoScreen-Desktop/releases">Version history</a> &nbsp; · &nbsp;
   <a href="SUPPORT.md">Help</a>
 </p>
 
 Import database search results, identify duplicate records, screen titles and full texts, and prepare a PRISMA flow diagram. Work offline on your PC with a guest profile or separate local reviewer accounts.
 
-**[Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip)** &nbsp; · &nbsp; Version 4.2 &nbsp; · &nbsp; 14.0 MB &nbsp; · &nbsp; [Verify the download](SUPPORT.md#verify-your-download)
+**[Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip)** &nbsp; · &nbsp; Version 4.2 &nbsp; · &nbsp; 14.0 MB &nbsp; · &nbsp; [Verify the download](SUPPORT.md#verify-your-download)
 
 Right-click the ZIP in File Explorer and choose **Extract All**. Open the extracted folder and run **NanoScreen.exe**. Keep the `_internal` folder beside it. The app includes its Python runtime.
 
@@ -41,7 +41,7 @@ Right-click the ZIP in File Explorer and choose **Extract All**. Open the extrac
 
 ## Try a practice review
 
-[Download eight fictional references](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/examples/NanoScreen-Practice.csv) and follow the [walkthrough](docs/Quick-start.md). Two entries share the same DOI in different formats. Can you identify the stronger record and decide what to do with two similar student surveys?
+[Download eight fictional references](https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv) and follow the [walkthrough](docs/Quick-start.md). Two entries share the same DOI in different formats. Can you identify the stronger record and decide what to do with two similar student surveys?
 
 ![Title and abstract screening with highlighted terms, review criteria, notes and decision buttons](assets/screening.png)
 
@@ -63,7 +63,7 @@ The browser displays the app running on your computer. You can screen without in
 <details>
 <summary><strong>How do I install the Windows package?</strong></summary>
 
-[Download the Windows ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip) and use **Extract All** to unpack it into a new folder where you can save files. Open **NanoScreen.exe** from that folder. Both the executable and `_internal` are required. To launch the app from your desktop, create a shortcut to the executable and leave the original in place.
+[Download the Windows ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip) and use **Extract All** to unpack it into a new folder where you can save files. Open **NanoScreen.exe** from that folder. Both the executable and `_internal` are required. To launch the app from your desktop, create a shortcut to the executable and leave the original in place.
 
 </details>
 
