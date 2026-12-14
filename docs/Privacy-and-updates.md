@@ -4,7 +4,7 @@
 
 ## What stays on the PC
 
-NanoScreen runs a local service and uses your browser to show its interface. Routine screening works offline. A GitHub account is unnecessary for downloading a public release or using NanoScreen.
+NanoScreen runs a local service and uses your browser to show its interface. Routine screening works offline. You can download the Windows ZIP and use NanoScreen without a GitHub account.
 
 The Windows package creates a **data** folder beside the executable. It contains the local catalog and may include accounts, project files, source exports, notes, backups and managed PDFs. Projects may also have folders you chose elsewhere.
 

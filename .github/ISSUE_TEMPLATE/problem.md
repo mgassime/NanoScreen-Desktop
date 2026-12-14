@@ -1,9 +1,6 @@
 ---
 name: Report a problem
 about: Describe a reproducible problem with NanoScreen Desktop on Windows
-title: ""
-labels: ""
-assignees: ""
 ---
 
 <!-- Public issue. Use fictional data. Remove personal information, local addresses and sensitive paths. Do not attach a database, backup, real review or PDFs. -->
@@ -14,9 +11,7 @@ assignees: ""
 
 ### How can we reproduce it?
 
-1.
-2.
-3.
+<!-- Describe each step, including the file format or screening stage if relevant. -->
 
 ### Environment
 
@@ -24,4 +19,4 @@ assignees: ""
 - Windows version
 - Browser
 - Import format, if relevant
-- Does this happen with the practice CSV?
+- Does this happen with the vitamin D practice CSV?

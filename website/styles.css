@@ -11,7 +11,7 @@
   scroll-padding-top:24px;
 }
 * {box-sizing:border-box}
-body,h1,h2,h3,p,figure,ol {margin:0}
+body,h1,h2,h3,p,ol,dl,dd,h4 {margin:0}
 [hidden] {display:none !important}
 a {color:var(--blue);text-underline-offset:3px}
 a:hover {text-decoration-thickness:2px}
@@ -24,8 +24,8 @@ h1,h2,h3 {text-wrap:balance;line-height:1.15}
 h2 {font-size:clamp(1.9rem,3.2vw,2.65rem);letter-spacing:-.045em}
 h3 {font-size:1.18rem;letter-spacing:-.02em}
 .wrap {width:min(var(--container),90%);margin-inline:auto}
-.mast,.brand,nav,.actions,.primary,.demo-top,.demo-bottom,.selector,figcaption,.foot {display:flex;align-items:center}
-.mast,.demo-top,.demo-bottom,figcaption {justify-content:space-between}
+.mast,.brand,nav,.actions,.primary,.demo-top,.demo-bottom,.foot {display:flex;align-items:center}
+.mast,.demo-top,.demo-bottom {justify-content:space-between}
 .mast {min-height:82px;gap:1.25rem}
 .brand,nav a,.primary,.textlink,.foot a {text-decoration:none}
 .brand {gap:.7rem;color:var(--ink);font-weight:750;font-size:1.27rem;line-height:1.16;letter-spacing:-.035em}
@@ -57,19 +57,20 @@ h1 em {font-style:normal;color:var(--blue)}
 .rule strong {color:var(--ink)}
 .record,.fallback {padding:1.45rem var(--pad) 1.35rem}
 .record h3 {font-size:clamp(1.25rem,1.85vw,1.55rem);line-height:1.28;margin:.56rem 0 .75rem}
-#abstract {color:var(--muted);min-height:4.8em}
+#abstract {color:var(--muted)}
 .choices {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.62rem;padding-inline:var(--pad)}
 .choices button,#restart {border-radius:9px;padding:.65rem .3rem;border:1px solid var(--edge);background:var(--fill);color:var(--tone);font-weight:650;min-height:48px}
 .choices button:hover,#restart:hover {border-color:var(--tone)}
-#include {--tone:#07634f;--fill:#e7f8f0;--edge:#acdccc}
-#exclude {--tone:#ac3148;--fill:#fff0f2;--edge:#f5c6ce}
-#maybe {--tone:#835109;--fill:#fff6df;--edge:#f2d598}
+#include,.tally.include {--tone:#07634f;--fill:#e7f8f0;--edge:#acdccc}
+#exclude,.tally.exclude {--tone:#ac3148;--fill:#fff0f2;--edge:#f5c6ce}
+#maybe,.tally.maybe {--tone:#835109;--fill:#fff6df;--edge:#f2d598}
 kbd {font:600 .75rem/1.1 "Segoe UI",sans-serif;display:inline-block;margin-left:.3rem;border:1px solid var(--edge);padding:.18rem .32rem;border-radius:4px;background:#ffffffa8;vertical-align:middle}
 .demo-bottom {color:var(--muted);gap:.6rem;padding:.64rem var(--pad);margin-top:.45rem;font-size:.835rem}
 #undo {min-height:44px;color:var(--blue);font-weight:600;white-space:nowrap}
 .results {padding-inline:var(--pad)}
 .results ol {list-style:none;padding:0 0 1rem}
-.results li {display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;border-top:1px solid var(--line);padding:.45rem 0}
+.results li {font-size:.93rem;border-top:1px solid var(--line);padding:.72rem 0;color:var(--muted)}
+.results strong {display:block;color:var(--ink);margin-bottom:.18rem}
 #restart {--tone:var(--blue);--fill:#edf4ff;--edge:#c3d6f7;width:100%}
 .tour,.setup-inner,.faq {padding-block:clamp(3.8rem,6.6vw,6rem)}
 .tour h2,.setup h2 {margin-top:.6rem}
@@ -79,13 +80,26 @@ kbd {font:600 .75rem/1.1 "Segoe UI",sans-serif;display:inline-block;margin-left:
 .workflow li::before,.steps li::before {content:counter(stage,decimal-leading-zero);position:absolute;left:0;color:var(--blue);font-size:.88rem;font-weight:700;letter-spacing:.04em;font-variant-numeric:tabular-nums}
 .workflow li+li {margin-top:1.6rem}
 .workflow p {margin-top:.48rem;color:var(--muted)}
-.screens {min-width:0}
-.selector {gap:1.4rem;margin-bottom:1rem;border-bottom:1px solid var(--line)}
-.selector button {min-height:44px;color:var(--muted);font-size:.96rem;font-weight:600;border-bottom:3px solid transparent}
-.selector button[aria-pressed=true] {border-bottom-color:var(--blue);color:var(--blue)}
-#full {display:block;cursor:zoom-in;border-radius:12px;overflow:hidden;box-shadow:0 10px 35px #203d6510;border:1px solid var(--line)}
-.screens img {display:block;width:100%;height:auto}
-figcaption {margin-top:.85rem;font-size:.83rem;color:var(--muted);flex-wrap:wrap;gap:.6rem}
+/* The training example mirrors the eight-record practice CSV. */
+.project {min-width:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:0 14px 42px #203d6510;--inset:clamp(1.1rem,2.4vw,1.8rem)}
+.project-head {background:var(--ink);color:white;padding:1.4rem var(--inset)}
+.project-head .eyebrow {color:#85e6cf;font-size:.72rem;letter-spacing:.12em}
+.project-head h3 {margin-top:.42rem;font-size:clamp(1.22rem,2vw,1.55rem);line-height:1.25}
+.metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:#f6f9fd;border-bottom:1px solid var(--line);padding:1rem 0}
+.metrics div {display:flex;flex-direction:column-reverse;align-items:center;gap:.16rem}
+.metrics div+div {border-left:1px solid var(--line)}
+.metrics dt {font-size:.85rem;color:var(--muted)}
+.metrics dd {font-size:1.65rem;line-height:1.15;font-weight:700;font-variant-numeric:tabular-nums}
+.key {padding:1.15rem var(--inset) 0}
+.key h4 {font-weight:650;font-size:.98rem;padding-bottom:.8rem;border-bottom:1px solid var(--line)}
+.key summary {justify-content:flex-start;align-items:center;gap:.65rem;font-size:.96rem;padding:.75rem 0}
+.key summary::after {margin-left:auto}
+.key ul {list-style:none;margin:0;padding:0 0 .92rem}
+.key li {color:var(--muted);line-height:1.5;font-size:.91rem}
+.key li+li {margin-top:.68rem}
+.key li strong {color:var(--ink);display:block;font-size:.89rem}
+.tally {display:inline-grid;place-items:center;border-radius:7px;width:1.7rem;height:1.7rem;background:var(--fill);color:var(--tone);font-weight:700}
+.sample-link {display:inline-flex;align-items:center;gap:.6rem;padding:1rem var(--inset);font-size:.94rem;font-weight:600}
 .setup {background:#102c48;color:white}
 .setup-inner {grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}
 .setup .eyebrow,.steps li::before {color:#76e4ca}

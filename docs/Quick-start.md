@@ -2,7 +2,7 @@
 
 # Screen your first references
 
-Start with a practice project. You can try the full decision process without opening a real review.
+[Try three fictional abstracts online](https://nanoscreen-desktop.pages.dev/#practice) or use the Windows app to practice importing, deduplicating and screening the full sample.
 
 ## Open NanoScreen on Windows
 
@@ -13,19 +13,36 @@ Start with a practice project. You can try the full decision process without ope
 
 > If you receive a security warning, verify the source of the download and follow your organization's software policy. Do not disable your security tools.
 
-## Practice with eight fictional records
+## Practice with a global vitamin D review
 
-[Download the practice CSV](https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv) or [preview the records](../examples/NanoScreen-Practice.csv). All records and identifiers are fictional. Keep them separate from real evidence.
+[Download the practice CSV](https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv) or [preview its eight records](../examples/NanoScreen-Practice.csv). These fictional cases are adapted from the NanoScreen vitamin D training exercises. Keep them separate from real research.
 
-1. Select **Continue as guest** and choose **New project**. Name it *Screening practice*.
-2. Use this example eligibility rule. Include original studies of breast cancer awareness or screening among women in Yemen. Exclude unrelated conditions. Mark unclear populations for further review.
-3. Select **Import references**, choose the CSV and inspect the preview. Check **Title**, **Abstract Note**, **Authors**, **Year** and **DOI**. Confirm the import.
-4. Open **Deduplication** and run a search. The first two rows show the same DOI in different formats. Compare the abstracts, retain the more complete record and archive the duplicate. If you archive only this copy, seven active records remain.
-5. Compare the two student surveys. A similar title alone may be insufficient to tell whether they describe the same report. Leave uncertain matches for manual review.
-6. Open **Title & abstract screening**. Try **Include** for the awareness survey, **Exclude** for the cardiovascular survey and **Maybe** when the study location is unclear. Inspect the record with a missing title before making a decision.
-7. Open **Full-text screening** to see which records advanced. In a real review, retrieve and read each full report before deciding. The practice CSV contains no full texts.
+**Review question**
 
-![NanoScreen Desktop 4.1 with highlighted terms in a fictional abstract, review criteria, decision buttons and a reviewer notes panel](../assets/screening.png)
+Does vitamin D supplementation affect cardiometabolic outcomes in adults? Consider trials from any location. Include randomized comparisons that isolate the effect of vitamin D and assess outcomes such as glucose, insulin sensitivity or blood pressure.
+
+1. Choose **Continue as guest → New project**. Name it *Vitamin D and cardiometabolic health*.
+2. Select **Import references**, choose the CSV and check the preview. Confirm the mapping for **Title**, **Abstract Note**, **Authors** and **Year**. Import all eight records.
+3. In **Deduplication**, search for exact title matches. The first two records share a title, authors and year. Both describe **D01**. Keep the entry with the complete abstract, including the 12-week follow-up. Archive the shorter copy. Seven active records should remain.
+4. Open **Title & abstract screening**. Each abstract begins with a case code. Decide whether to advance the record, exclude it or flag uncertainty. Try adding a note to D04 about what you would check in the full text.
+5. Compare your decisions with the guide below. Open **Full-text screening** to see the records that advanced. The CSV contains no full papers, so the exercise ends at this point.
+
+<details>
+<summary><strong>Suggested decisions for the seven cases</strong></summary>
+
+| Case | Decision | Reason |
+| --- | --- | --- |
+| D01 | Include | The trial randomized adults to vitamin D or placebo and assessed fasting glucose. |
+| D02 | Exclude | The workplace survey observed vitamin D levels without assigning treatment. |
+| D03 | Exclude | Bone density and fractures fall outside the review outcomes. |
+| D04 | Maybe | The report leaves allocation and the independent role of vitamin D unclear. |
+| D05 | Include | The randomized comparison measured insulin sensitivity. |
+| D06 | Exclude | The experiment involved mice. |
+| D07 | Include | Both groups followed the same exercise plan, so the trial isolates vitamin D. |
+
+The suggested decisions advance three records to full text, exclude three and leave one pending. Final study counts require full-text review.
+
+</details>
 
 ## Use the keyboard
 
@@ -39,15 +56,15 @@ Use these keys while the screening record has focus. Click outside the notes or 
 | <kbd>B</kbd> | Toggle a bookmark |
 | <kbd>F</kbd> | Flag the record for attention |
 | <kbd>←</kbd> / <kbd>→</kbd> | Move between records |
-| <kbd>U</kbd> | Undo a decision in Desktop 4.2 |
-| <kbd>?</kbd> | Show the shortcut guide in Desktop 4.2 |
+| <kbd>U</kbd> | Undo a decision |
+| <kbd>?</kbd> | Show the shortcut guide |
 | <kbd>Esc</kbd> | Leave focus mode |
 
 Made a mistake? Choose **Undo last decision** or inspect the record's **History**. You can add notes and optional exclusion reasons. Wait for the saved indicator before closing the app.
 
 ## Check a bibliography in Citation Explorer
 
-In Desktop 4.2, open a study in the reference library and choose **Check references**. Paste the numbered bibliography to work locally. An optional online lookup sends a DOI to the lookup service, so use a real publication for that option.
+Open a study in the reference library and choose **Check references**. Paste the numbered bibliography to work locally. An optional online lookup sends a DOI to the lookup service, so use a real publication for that option.
 
 Review the matches against your existing library. A similar title may belong to a different paper. In this window, **I** selects a reference for import, **E** skips it and **M** defers it. Check your selections and confirm the addition. Only the records you choose enter the project. Discard the draft if you decide to keep none.
 

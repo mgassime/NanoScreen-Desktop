@@ -29,6 +29,6 @@ Compare the full **Hash** value with the checksum above, ignoring capitalization
 
 ## Ask for help
 
-[Search existing issues](https://github.com/mgassime/NanoScreen-Desktop/issues) or [open a new issue](https://github.com/mgassime/NanoScreen-Desktop/issues/new/choose). Include your NanoScreen version, Windows version, what you did and what happened. If possible, reproduce the problem with the [fictional practice records](examples/NanoScreen-Practice.csv).
+[Search existing issues](https://github.com/mgassime/NanoScreen-Desktop/issues) or [open a new issue](https://github.com/mgassime/NanoScreen-Desktop/issues/new/choose). Include your NanoScreen version, Windows version, what you did and what happened. If possible, reproduce the problem with the [fictional vitamin D records](examples/NanoScreen-Practice.csv).
 
 **GitHub issues are public.** Remove names, email addresses, private paths, credentials, local session URLs and unpublished material. Never upload your project folder, database, backup or PDFs to an issue.

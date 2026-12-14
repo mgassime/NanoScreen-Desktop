@@ -3,19 +3,28 @@
 // Fictional practice data. Decisions last only until this page is reloaded.
 const papers = [
   {
-    topic: 'Screening in Sana’a',
-    title: 'Breast cancer screening among women in Sana’a',
-    abstract: 'A household survey asked adult women in Yemen about breast cancer awareness, previous screening and barriers to mammography.'
+    code: 'D01',
+    topic: 'Fasting glucose',
+    title: 'Vitamin D and fasting glucose in adults with prediabetes',
+    abstract: 'Adults with prediabetes were randomly assigned to daily vitamin D or placebo. Investigators measured fasting glucose at baseline and after 12 weeks.',
+    suggested: 'Include',
+    reason: 'Random allocation and a glucose outcome meet the criteria.'
   },
   {
-    topic: 'Blood pressure',
-    title: 'Cardiovascular risk factors in a hospital population',
-    abstract: 'Researchers surveyed adults in Yemen about hypertension and diabetes. The survey collected blood pressure measurements and medication histories.'
+    code: 'D02',
+    topic: 'Workplace survey',
+    title: 'Vitamin D status and blood pressure in working adults',
+    abstract: 'A workplace survey measured vitamin D levels and blood pressure at a single visit. Researchers compared employees with different vitamin D levels.',
+    suggested: 'Exclude',
+    reason: 'This survey measured exposure without assigning treatment.'
   },
   {
-    topic: 'Student survey',
-    title: 'Knowledge of mammography among university students',
-    abstract: 'A university survey assessed female students’ knowledge of mammography. The abstract gives no information about the country where the study took place.'
+    code: 'D04',
+    topic: 'Nutrition program',
+    title: 'Vitamin D in a nutrition program for adults at risk of diabetes',
+    abstract: 'Adults joined a nutrition program or received usual care. The report mentions vitamin D and changes in blood glucose but does not describe allocation or the other components of the program.',
+    suggested: 'Maybe',
+    reason: 'Check how groups were assigned and whether the effect of vitamin D can be isolated.'
   }
 ];
 
@@ -31,20 +40,24 @@ function render() {
   get('choices').hidden = complete;
   get('results').hidden = !complete;
   if (!complete) {
-    get('position').textContent = 'Fictional record ' + (index + 1) + ' of ' + papers.length;
+    get('position').textContent = 'Training case ' + papers[index].code;
     get('paper').textContent = papers[index].title;
     get('abstract').textContent = papers[index].abstract;
     return;
   }
 
   get('position').textContent = 'Practice complete';
-  get('paper').textContent = 'Your screening decisions';
-  get('abstract').textContent = 'In NanoScreen, included records advance to full-text review. You can return to uncertain records before finalizing the list.';
+  get('paper').textContent = 'Compare your decisions';
+  get('abstract').textContent = 'Check the reasons below. Use Undo to change your last decision.';
   const rows = answers.map((decision, i) => {
     const row = document.createElement('li');
+    const paper = papers[i];
     const label = document.createElement('strong');
-    label.textContent = decision;
-    row.append(papers[i].topic, label);
+    label.textContent = paper.code + ' · ' + paper.topic + ' · ' + decision;
+    const feedback = document.createElement('span');
+    feedback.textContent = (decision === paper.suggested ? 'Matches the guide. ' :
+      'The guide suggests ' + paper.suggested + '. ') + paper.reason;
+    row.append(label, feedback);
     return row;
   });
   get('decisions').replaceChildren(...rows);
@@ -54,14 +67,14 @@ function decide(choice) {
   if (answers.length === papers.length) return;
   answers.push(choice);
   render();
-  if (answers.length === papers.length) get('restart').focus({ preventScroll: true });
+  if (answers.length === papers.length) get('paper').focus();
 }
 
 function back() {
   if (!answers.length) return;
   answers.pop();
   render();
-  get('include').focus({ preventScroll: true });
+  get('include').focus();
 }
 
 choices.forEach(choice => {
@@ -71,7 +84,7 @@ get('undo').addEventListener('click', back);
 get('restart').addEventListener('click', () => {
   answers.length = 0;
   render();
-  get('include').focus({ preventScroll: true });
+  get('include').focus();
 });
 
 // Keyboard shortcuts apply only while the practice panel has focus.
@@ -86,28 +99,3 @@ get('practice').addEventListener('keydown', event => {
 });
 render();
 get('review').hidden = false;
-
-const views = {
-  projects: {
-    image: './images/dashboard.png',
-    alt: 'Project dashboard with three example reviews and progress for each stage',
-    width: 1440, height: 830
-  },
-  screening: {
-    image: './images/screening.png',
-    alt: 'Title and abstract review with highlighted keywords, eligibility criteria and decision buttons',
-    width: 1520, height: 1340
-  }
-};
-for (const [id, view] of Object.entries(views)) {
-  get(id).addEventListener('click', () => {
-    for (const name of Object.keys(views)) get(name).setAttribute('aria-pressed', String(name === id));
-    const shot = get('shot');
-    shot.alt = view.alt;
-    shot.width = view.width;
-    shot.height = view.height;
-    shot.src = view.image;
-    get('full').href = get('zoom').href = view.image;
-  });
-}
-get('selector').hidden = false;

@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NanoScreen Desktop for Windows | Focuswell Lab</title>
-  <meta name="description" content="Screen studies offline with NanoScreen Desktop. Try three sample abstracts, explore the review workflow and download the Windows app from GitHub.">
+  <meta name="description" content="Screen studies offline with NanoScreen Desktop. Try three fictional abstracts from a global vitamin D review and download the Windows app.">
   <meta name="theme-color" content="#102c48">
   <meta property="og:title" content="NanoScreen Desktop for Windows">
   <meta property="og:description" content="From imported references to a PRISMA diagram, keep your systematic review on your PC.">
   <meta property="og:type" content="website">
   <link rel="icon" href="./images/nanoscreen.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./practice.js"></script>
+  <link rel="stylesheet" href="./styles.css?v=vitamin-d">
+  <script defer src="./practice.js?v=vitamin-d"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -42,14 +42,14 @@
       </section>
       <section class="demo" id="practice" tabindex="-1" aria-labelledby="demo-title">
         <div class="demo-top">
-          <h2 id="demo-title"><span aria-hidden="true" class="dot"></span> Screening demo</h2>
+          <h2 id="demo-title"><span aria-hidden="true" class="dot"></span> Vitamin D screening demo</h2>
           <span class="counter" id="counter">3 fictional records</span>
         </div>
-        <div class="rule"><strong>Include</strong> surveys on breast cancer screening among women in Yemen.</div>
+        <div class="rule"><strong>Include</strong> randomized trials in adults worldwide that isolate the effect of vitamin D on cardiometabolic outcomes.</div>
         <div id="review" hidden>
           <div class="record" aria-live="polite" aria-atomic="true">
             <p class="eyebrow" id="position"></p>
-            <h3 id="paper"></h3>
+            <h3 id="paper" tabindex="-1"></h3>
             <p id="abstract"></p>
           </div>
           <div class="choices" id="choices" role="group" aria-label="Screen the example record">
@@ -62,7 +62,7 @@
             <button type="button" id="restart">Try again</button>
           </div>
           <div class="demo-bottom">
-            <span>Practice only. Nothing is saved.</span>
+            <span>Fictional records · No data saved</span>
             <button id="undo" type="button" aria-keyshortcuts="U" disabled>↶ Undo</button>
           </div>
         </div>
@@ -85,16 +85,43 @@
         <li><h3>Report your selection</h3>
           <p>Link reports to studies, record full-text exclusions and check the counts in your draft PRISMA diagram. Export a PNG, PDF or editable SVG.</p></li>
       </ol>
-      <figure class="screens">
-        <div class="selector" id="selector" role="group" aria-label="Desktop screenshots" hidden>
-          <button type="button" id="projects" aria-pressed="true">Projects</button>
-          <button type="button" id="screening" aria-pressed="false">Screening</button>
+      <section class="project" aria-labelledby="project-title" id="training">
+        <div class="project-head">
+          <p class="eyebrow">Global review · Training project</p>
+          <h3 id="project-title">Vitamin D and cardiometabolic health</h3>
         </div>
-        <a id="full" href="./images/dashboard.png" aria-label="Open the full-size screenshot">
-          <img id="shot" src="./images/dashboard.png" alt="Project dashboard with three example reviews and progress for each stage" width="1440" height="830" loading="lazy">
-        </a>
-        <figcaption>Desktop 4.1 with fictional data <a id="zoom" href="./images/dashboard.png">Full size ↗</a></figcaption>
-      </figure>
+        <dl class="metrics">
+          <div><dt>Imported</dt><dd>8</dd></div>
+          <div><dt>Duplicate</dt><dd>1</dd></div>
+          <div><dt>To screen</dt><dd>7</dd></div>
+        </dl>
+        <div class="key">
+          <h4>Suggested screening decisions</h4>
+          <details name="outcomes" open>
+            <summary><span class="tally include">3</span>Include</summary>
+            <ul>
+              <li><strong>D01 · Fasting glucose</strong> Random allocation and a glucose outcome meet the criteria.</li>
+              <li><strong>D05 · Insulin sensitivity</strong> The trial compares vitamin D with placebo and measures insulin sensitivity.</li>
+              <li><strong>D07 · Exercise program</strong> Both groups followed the same exercise program. Only vitamin D differed.</li>
+            </ul>
+          </details>
+          <details name="outcomes">
+            <summary><span class="tally exclude">3</span>Exclude</summary>
+            <ul>
+              <li><strong>D02 · Workplace survey</strong> This survey measured exposure without assigning treatment.</li>
+              <li><strong>D03 · Bone health</strong> The trial reports only skeletal outcomes.</li>
+              <li><strong>D06 · Animal study</strong> The study used mice. This review includes adults only.</li>
+            </ul>
+          </details>
+          <details name="outcomes">
+            <summary><span class="tally maybe">1</span>Maybe</summary>
+            <ul>
+              <li><strong>D04 · Nutrition program</strong> Check how groups were assigned and whether the effect of vitamin D can be isolated.</li>
+            </ul>
+          </details>
+        </div>
+        <a class="sample-link" href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">Download the practice CSV <span aria-hidden="true">↓</span></a>
+      </section>
     </div>
   </section>
 
@@ -108,7 +135,7 @@
       <ol class="steps">
         <li><strong>Extract the ZIP.</strong> Right-click <code>NanoScreen-Windows.zip</code> and choose <b>Extract All</b>. Pick a writable folder outside cloud sync.</li>
         <li><strong>Launch NanoScreen.</strong> Run <code>NanoScreen.exe</code> with the <code>_internal</code> folder beside it. Leave the console open while you work in your browser.</li>
-        <li><strong>Try eight fictional records.</strong> Select <b>Continue as guest</b>, then <b>New project</b>. Download the <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">practice CSV</a> and choose <b>Import references</b>.</li>
+        <li><strong>Try the vitamin D review.</strong> Select <b>Continue as guest</b>, then <b>New project</b>. Choose <b>Import references</b> and open the <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">practice CSV</a>.</li>
       </ol>
     </div>
   </section>
@@ -119,7 +146,7 @@
       <details><summary>Why does the Windows app open a browser?</summary>
         <p>The browser displays a local service running on your PC. Routine screening works offline. The Windows package includes Python, and you can screen without a browser extension. Use <b>Quit</b> in NanoScreen when you finish.</p></details>
       <details><summary>Where are my projects stored?</summary>
-        <p>The Windows app creates a <code>data</code> folder beside the executable. Protect this folder and any exported projects with appropriate Windows permissions. Online lookups and optional sharing can send information beyond your PC. This demo uses fictional records and accepts no uploads.</p></details>
+        <p>The Windows app creates a <code>data</code> folder beside the executable. Protect this folder and any exported projects with appropriate Windows permissions. Online lookups and optional sharing can send information beyond your PC. The demo on this page uses fictional records and accepts no uploads.</p></details>
       <details><summary>How do I update safely?</summary>
         <p>Export a complete project copy, quit NanoScreen and back up the closed data folder. Extract the next version separately and check your imported work before removing the old installation. Follow the <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Privacy-and-updates.md">backup and update guide</a>.</p></details>
       <details><summary>Where can I get help?</summary>
@@ -129,7 +156,7 @@
 </main>
 <footer><div class="wrap foot">
   <span>NanoScreen Desktop by <a href="https://focuswelllab.com/">Focuswell Lab</a></span>
-  <a href="https://github.com/mgassime/NanoScreen-Desktop">GitHub ↗</a><a href="#top">Back to top ↑</a>
+  <a href="#top">Back to top ↑</a>
 </div></footer>
 </body>
 </html>

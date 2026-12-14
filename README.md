@@ -13,19 +13,17 @@
 </p>
 
 <p align="center">
+  <a href="https://nanoscreen-desktop.pages.dev/#practice">Try screening</a> &nbsp; · &nbsp;
   <a href="docs/Quick-start.md">Quick start</a> &nbsp; · &nbsp;
   <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">Practice CSV</a> &nbsp; · &nbsp;
-  <a href="https://github.com/mgassime/NanoScreen-Desktop/releases">Version history</a> &nbsp; · &nbsp;
   <a href="SUPPORT.md">Help</a>
 </p>
 
 Import database search results, identify duplicate records, screen titles and full texts, and prepare a PRISMA flow diagram. Work offline on your PC with a guest profile or separate local reviewer accounts.
 
-**[Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip)** &nbsp; · &nbsp; Version 4.2 &nbsp; · &nbsp; 14.0 MB &nbsp; · &nbsp; [Verify the download](SUPPORT.md#verify-your-download)
+**[NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip)** &nbsp; · &nbsp; Version 4.2 &nbsp; · &nbsp; 14.0 MB &nbsp; · &nbsp; [Verify the download](SUPPORT.md#verify-your-download)
 
 Right-click the ZIP in File Explorer and choose **Extract All**. Open the extracted folder and run **NanoScreen.exe**. Keep the `_internal` folder beside it. The app includes its Python runtime.
-
-![NanoScreen Desktop showing three example projects and screening progress for each stage](assets/dashboard.png)
 
 ## From search results to included studies
 
@@ -39,13 +37,21 @@ Right-click the ZIP in File Explorer and choose **Extract All**. Open the extrac
 | Organize the evidence | Attach PDFs, link multiple reports to a study, customize extraction fields and record risk-of-bias judgments. |
 | Report study selection | Check your search log and draft PRISMA flow diagram. Export the figure as PNG, PDF or editable SVG. |
 
-## Try a practice review
+## Try a global vitamin D review
 
-[Download eight fictional references](https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv) and follow the [walkthrough](docs/Quick-start.md). Two entries share the same DOI in different formats. Can you identify the stronger record and decide what to do with two similar student surveys?
+[Screen three abstracts in your browser](https://nanoscreen-desktop.pages.dev/#practice) or [download the practice CSV](https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv) for NanoScreen Desktop. These fictional records are adapted from the vitamin D training exercises. They are for practice only.
 
-![Title and abstract screening with highlighted terms, review criteria, notes and decision buttons](assets/screening.png)
+The review asks whether vitamin D affects cardiometabolic outcomes in adults. Randomized trials from any location are eligible if the comparison isolates the effect of vitamin D.
 
-*The screenshots show NanoScreen Desktop 4.1 with demonstration data. Controls may vary by release.*
+| Practice step | What to look for |
+| --- | --- |
+| Import eight records | Two entries describe the same fasting glucose trial. Compare their abstracts before keeping one. |
+| Screen seven titles and abstracts | Distinguish randomized trials from observational studies. Flag unclear allocation for a closer look. |
+| Discuss a disagreement | In D07, both groups exercised. Does that prevent you from assessing vitamin D separately? |
+
+[Follow the desktop exercise](docs/Quick-start.md#practice-with-a-global-vitamin-d-review) · [Check the suggested decisions](https://nanoscreen-desktop.pages.dev/#training)
+
+### Screening shortcuts
 
 | Include | Exclude | Maybe | Bookmark | Flag | Previous / next |
 | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -56,14 +62,7 @@ Right-click the ZIP in File Explorer and choose **Extract All**. Open the extrac
 <details>
 <summary><strong>Why does the Windows application open a browser?</strong></summary>
 
-The browser displays the app running on your computer. You can screen without installing a browser extension. Keep the console open during your review. Routine screening works offline. When you finish, use **Quit** in NanoScreen.
-
-</details>
-
-<details>
-<summary><strong>How do I install the Windows package?</strong></summary>
-
-[Download the Windows ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip) and use **Extract All** to unpack it into a new folder where you can save files. Open **NanoScreen.exe** from that folder. Both the executable and `_internal` are required. To launch the app from your desktop, create a shortcut to the executable and leave the original in place.
+The browser displays the app running on your computer. No extension is required. Keep the console open during your review. Routine screening works offline. When you finish, use **Quit** in NanoScreen.
 
 </details>
 
@@ -84,5 +83,3 @@ Export a **Complete project** copy first, quit NanoScreen and back up the closed
 ## Help and feedback
 
 Read the [troubleshooting guide](SUPPORT.md), [report a problem](https://github.com/mgassime/NanoScreen-Desktop/issues/new?template=problem.md) or [suggest an improvement](https://github.com/mgassime/NanoScreen-Desktop/issues/new?template=suggestion.md). GitHub issues are public. Use the fictional practice data and keep personal information, unpublished references and project files private.
-
-<p align="center"><a href="https://focuswelllab.com/">Focuswell Lab</a> &nbsp; · &nbsp; <a href="https://github.com/mgassime/NanoScreen-Desktop/releases">Version history</a> &nbsp; · &nbsp; <a href="docs/Quick-start.md">User guide</a></p>
