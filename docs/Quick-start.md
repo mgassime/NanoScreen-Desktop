@@ -6,8 +6,8 @@ Start with a practice project. You can try the full decision process without ope
 
 ## Open NanoScreen on Windows
 
-1. Go to [Windows releases](https://github.com/mgassime/NanoScreen-Desktop/releases). Under **Assets**, download **NanoScreen-Windows.zip**. The automatic *Source code* archives contain the files for this GitHub page.
-2. Right-click the download and choose **Extract All**. Choose a folder where your Windows account can write files, outside any live cloud sync folder.
+1. [Download NanoScreen.rar](https://github.com/mgassime/NanoScreen-Desktop/releases/latest/download/NanoScreen.rar) or choose it under **Assets** on the [Releases page](https://github.com/mgassime/NanoScreen-Desktop/releases). The automatic *Source code* archives contain the files for this GitHub page.
+2. Extract **all** files in the RAR archive. If File Explorer cannot open it, use a RAR extractor such as [7-Zip](https://www.7-zip.org/). Choose a folder where your Windows account can write files, outside any live cloud sync folder.
 3. Open the extracted folder and run **NanoScreen.exe**. Keep the **_internal** folder beside it. The packaged app includes its Python runtime.
 4. Chrome or your default browser opens a local page. Keep the console window open while working. Use **Quit** in NanoScreen when finished.
 
@@ -39,9 +39,17 @@ Use these keys while the screening record has focus. Click outside the notes or 
 | <kbd>B</kbd> | Toggle a bookmark |
 | <kbd>F</kbd> | Flag the record for attention |
 | <kbd>←</kbd> / <kbd>→</kbd> | Move between records |
+| <kbd>U</kbd> | Undo a decision in Desktop 4.2 |
+| <kbd>?</kbd> | Show the shortcut guide in Desktop 4.2 |
 | <kbd>Esc</kbd> | Leave focus mode |
 
 Made a mistake? Choose **Undo last decision** or inspect the record's **History**. You can add notes and optional exclusion reasons. Wait for the saved indicator before closing the app.
+
+## Check a bibliography in Citation Explorer
+
+In Desktop 4.2, open a study in the reference library and choose **Check references**. Paste the numbered bibliography to work locally. An optional online lookup sends a DOI to the lookup service, so use a real publication for that option.
+
+Review the matches against your existing library. A similar title may belong to a different paper. In this window, **I** selects a reference for import, **E** skips it and **M** defers it. Check your selections and confirm the addition. Only the records you choose enter the project. Discard the draft if you decide to keep none.
 
 ## Start a real review
 

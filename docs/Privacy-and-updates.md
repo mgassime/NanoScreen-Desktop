@@ -18,7 +18,7 @@ The Windows package creates a **data** folder beside the executable. It contains
 
 1. In each project, select **Open & share → Share a copy → Complete project**. Store the exported ZIP in a separate, protected location.
 2. Choose **Quit**. Back up the closed **data** folder and any separately stored project folders. Keep the original installation intact.
-3. Download the new **NanoScreen-Windows.zip** from [Releases](https://github.com/mgassime/NanoScreen-Desktop/releases). Extract it into a new writable folder. Keep each executable together with its own **_internal** folder.
+3. Download the new **NanoScreen.rar** from [Releases](https://github.com/mgassime/NanoScreen-Desktop/releases). Extract it into a new writable folder. Keep each executable together with its own **_internal** folder.
 4. Open the new copy and select the intended local profile. Select **Open or import project**, choose the complete project ZIP, then **Inspect project** and **Import into my workspace**.
 5. Compare reference totals, screening decisions, notes and attached PDFs with the original project. Check local reviewer access and assignments. Keep a verified backup.
 

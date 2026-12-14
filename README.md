@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mgassime/NanoScreen-Desktop/releases"><img src="assets/windows.svg" width="284" alt="Windows downloads"></a>
+  <a href="https://github.com/mgassime/NanoScreen-Desktop/releases/latest/download/NanoScreen.rar"><img src="assets/windows.svg" width="284" alt="Download for Windows"></a>
 </p>
 
 <p align="center">
@@ -21,7 +21,9 @@
 
 Import database search results, identify duplicate records, screen titles and full texts, and prepare a PRISMA flow diagram. Work offline on your PC with a guest profile or separate local reviewer accounts.
 
-**Getting the Windows app** — Open [Releases](https://github.com/mgassime/NanoScreen-Desktop/releases) and look for **NanoScreen-Windows.zip** under **Assets**. If no release is listed yet, you can explore the screenshots and practice data below.
+**[Download NanoScreen.rar](https://github.com/mgassime/NanoScreen-Desktop/releases/latest/download/NanoScreen.rar)** &nbsp; · &nbsp; [Release 4.2](https://github.com/mgassime/NanoScreen-Desktop/releases/tag/4.2) &nbsp; · &nbsp; 12.2 MB &nbsp; · &nbsp; [Verify the download](SUPPORT.md#verify-your-download)
+
+Extract the entire RAR archive and run **NanoScreen.exe**. Keep the **_internal** folder beside it. If File Explorer cannot open the archive, use a RAR extractor such as [7-Zip](https://www.7-zip.org/). The app includes its Python runtime.
 
 ![NanoScreen Desktop showing three example projects and screening progress for each stage](assets/dashboard.png)
 
@@ -31,6 +33,7 @@ Import database search results, identify duplicate records, screen titles and fu
 | --- | --- |
 | Bring searches together | Import RIS, PubMed NBIB, BibTeX, Excel, CSV and other formats, or connect to a local Zotero library. Label each import to keep the original source counts. |
 | Check duplicates | Compare DOI, PMID and title matches. Review candidate pairs, preserve useful citation fields and archive duplicate records. |
+| Follow a paper’s references | Open Citation Explorer from a study. Paste its bibliography or use an optional online DOI lookup, check for matches with your library and add only the references you select. |
 | Screen in two stages | Highlight keywords, record decisions and notes, then retrieve full texts and document exclusions. |
 | Work with other reviewers | Set up individual profiles, assign records, compare independent decisions and resolve conflicts. |
 | Organize the evidence | Attach PDFs, link multiple reports to a study, customize extraction fields and record risk-of-bias judgments. |
@@ -53,14 +56,14 @@ Import database search results, identify duplicate records, screen titles and fu
 <details>
 <summary><strong>Why does the Windows application open a browser?</strong></summary>
 
-The browser displays the app running on your computer. Keep the console open during your review. Routine screening works offline. When you finish, use **Quit** in NanoScreen.
+The browser displays the app running on your computer. You can screen without installing a browser extension. Keep the console open during your review. Routine screening works offline. When you finish, use **Quit** in NanoScreen.
 
 </details>
 
 <details>
 <summary><strong>How do I install the Windows package?</strong></summary>
 
-Choose **NanoScreen-Windows.zip** under [Release assets](https://github.com/mgassime/NanoScreen-Desktop/releases). Right-click the ZIP and select **Extract All**. Run **NanoScreen.exe** from a writable folder and keep **_internal** beside it. GitHub's green **Code** menu downloads the files for this page.
+Choose **NanoScreen.rar** under [Release assets](https://github.com/mgassime/NanoScreen-Desktop/releases). Extract the entire RAR archive. Run **NanoScreen.exe** from a writable folder and keep **_internal** beside it. GitHub's green **Code** menu downloads the files for this page.
 
 </details>
 
