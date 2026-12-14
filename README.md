@@ -9,21 +9,21 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/mgassime/NanoScreen-Desktop/releases/latest/download/NanoScreen.rar"><img src="assets/windows.svg" width="284" alt="Download for Windows"></a>
+  <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip"><img src="assets/windows.svg" width="284" alt="Download NanoScreen for Windows (ZIP)"></a>
 </p>
 
 <p align="center">
   <a href="docs/Quick-start.md">Quick start</a> &nbsp; · &nbsp;
   <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/examples/NanoScreen-Practice.csv">Practice CSV</a> &nbsp; · &nbsp;
-  <a href="https://github.com/mgassime/NanoScreen-Desktop/releases">All releases</a> &nbsp; · &nbsp;
+  <a href="https://github.com/mgassime/NanoScreen-Desktop/releases">Version history</a> &nbsp; · &nbsp;
   <a href="SUPPORT.md">Help</a>
 </p>
 
 Import database search results, identify duplicate records, screen titles and full texts, and prepare a PRISMA flow diagram. Work offline on your PC with a guest profile or separate local reviewer accounts.
 
-**[Download NanoScreen.rar](https://github.com/mgassime/NanoScreen-Desktop/releases/latest/download/NanoScreen.rar)** &nbsp; · &nbsp; [Release 4.2](https://github.com/mgassime/NanoScreen-Desktop/releases/tag/4.2) &nbsp; · &nbsp; 12.2 MB &nbsp; · &nbsp; [Verify the download](SUPPORT.md#verify-your-download)
+**[Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip)** &nbsp; · &nbsp; Version 4.2 &nbsp; · &nbsp; 14.0 MB &nbsp; · &nbsp; [Verify the download](SUPPORT.md#verify-your-download)
 
-Extract the entire RAR archive and run **NanoScreen.exe**. Keep the **_internal** folder beside it. If File Explorer cannot open the archive, use a RAR extractor such as [7-Zip](https://www.7-zip.org/). The app includes its Python runtime.
+Right-click the ZIP in File Explorer and choose **Extract All**. Open the extracted folder and run **NanoScreen.exe**. Keep the `_internal` folder beside it. The app includes its Python runtime.
 
 ![NanoScreen Desktop showing three example projects and screening progress for each stage](assets/dashboard.png)
 
@@ -63,7 +63,7 @@ The browser displays the app running on your computer. You can screen without in
 <details>
 <summary><strong>How do I install the Windows package?</strong></summary>
 
-Choose **NanoScreen.rar** under [Release assets](https://github.com/mgassime/NanoScreen-Desktop/releases). Extract the entire RAR archive. Run **NanoScreen.exe** from a writable folder and keep **_internal** beside it. GitHub's green **Code** menu downloads the files for this page.
+[Download the Windows ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip) and use **Extract All** to unpack it into a new folder where you can save files. Open **NanoScreen.exe** from that folder. Both the executable and `_internal` are required. To launch the app from your desktop, create a shortcut to the executable and leave the original in place.
 
 </details>
 
@@ -85,4 +85,4 @@ Export a **Complete project** copy first, quit NanoScreen and back up the closed
 
 Read the [troubleshooting guide](SUPPORT.md), [report a problem](https://github.com/mgassime/NanoScreen-Desktop/issues/new?template=problem.md) or [suggest an improvement](https://github.com/mgassime/NanoScreen-Desktop/issues/new?template=suggestion.md). GitHub issues are public. Use the fictional practice data and keep personal information, unpublished references and project files private.
 
-<p align="center"><a href="https://focuswelllab.com/">Focuswell Lab</a> &nbsp; · &nbsp; <a href="https://github.com/mgassime/NanoScreen-Desktop/releases">Windows releases</a> &nbsp; · &nbsp; <a href="docs/Quick-start.md">User guide</a></p>
+<p align="center"><a href="https://focuswelllab.com/">Focuswell Lab</a> &nbsp; · &nbsp; <a href="https://github.com/mgassime/NanoScreen-Desktop/releases">Version history</a> &nbsp; · &nbsp; <a href="docs/Quick-start.md">User guide</a></p>

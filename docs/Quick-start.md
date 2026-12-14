@@ -6,9 +6,9 @@ Start with a practice project. You can try the full decision process without ope
 
 ## Open NanoScreen on Windows
 
-1. [Download NanoScreen.rar](https://github.com/mgassime/NanoScreen-Desktop/releases/latest/download/NanoScreen.rar) or choose it under **Assets** on the [Releases page](https://github.com/mgassime/NanoScreen-Desktop/releases). The automatic *Source code* archives contain the files for this GitHub page.
-2. Extract **all** files in the RAR archive. If File Explorer cannot open it, use a RAR extractor such as [7-Zip](https://www.7-zip.org/). Choose a folder where your Windows account can write files, outside any live cloud sync folder.
-3. Open the extracted folder and run **NanoScreen.exe**. Keep the **_internal** folder beside it. The packaged app includes its Python runtime.
+1. [Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/refs/heads/main/assets/NanoScreen-Windows.zip). You can [verify the ZIP checksum](../SUPPORT.md#verify-your-download) before extracting the files.
+2. Right-click **NanoScreen-Windows.zip** in File Explorer and choose **Extract All**. Select a new writable folder outside any live cloud sync folder.
+3. Open the extracted folder and run **NanoScreen.exe**. Leave the `_internal` folder next to it. The packaged app includes its Python runtime.
 4. Chrome or your default browser opens a local page. Keep the console window open while working. Use **Quit** in NanoScreen when finished.
 
 > If you receive a security warning, verify the source of the download and follow your organization's software policy. Do not disable your security tools.
