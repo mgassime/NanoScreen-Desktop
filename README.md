@@ -4,7 +4,7 @@
 
 <h1 align="center">NanoScreen Desktop</h1>
 
-<p align="center"><strong>Systematic review screening for Windows</strong><br>
+<p align="center"><strong>Offline systematic review screening for Windows and the web</strong><br>
   A local workspace for researchers and review teams from <a href="https://focuswelllab.com/">Focuswell Lab</a>
 </p>
 
@@ -13,11 +13,17 @@
 </p>
 
 <p align="center">
-  <a href="https://nanoscreen-desktop.pages.dev/#practice">Try screening</a> &nbsp; · &nbsp;
+  <a href="https://nanoscreen.focuswelllab.com/#practice">Try screening</a> &nbsp; · &nbsp;
   <a href="docs/Quick-start.md">Quick start</a> &nbsp; · &nbsp;
   <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">Practice CSV</a> &nbsp; · &nbsp;
   <a href="SUPPORT.md">Help</a>
 </p>
+
+**[Open the installable offline app](https://nanoscreen.focuswelllab.com/app/)** · [Installation, backups and project transfers](docs/PWA.md)
+
+Start in a browser or install the web app. Wait for **Offline ready** before disconnecting. Projects stay in this browser profile until you export a copy. Back up important work regularly.
+
+## Windows edition
 
 Import database search results, identify duplicate records, screen titles and full texts, and prepare a PRISMA flow diagram. Work offline on your PC with a guest profile or separate local reviewer accounts.
 

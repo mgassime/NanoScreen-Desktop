@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NanoScreen Desktop for Windows | Focuswell Lab</title>
-  <meta name="description" content="Screen studies offline with NanoScreen Desktop. Try three fictional abstracts from a global vitamin D review and download the Windows app.">
+  <title>NanoScreen | Offline systematic review screening</title>
+  <meta name="description" content="Screen studies offline with NanoScreen. Install the web app, transfer projects to Windows or try a global vitamin D review.">
   <meta name="theme-color" content="#102c48">
-  <meta property="og:title" content="NanoScreen Desktop for Windows">
-  <meta property="og:description" content="From imported references to a PRISMA diagram, keep your systematic review on your PC.">
+  <meta property="og:title" content="NanoScreen for Windows and the web">
+  <meta property="og:description" content="From imported references to a PRISMA diagram, keep your systematic review on your device.">
   <meta property="og:type" content="website">
   <link rel="icon" href="./images/nanoscreen.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css?v=vitamin-d">
+  <link rel="stylesheet" href="./styles.css?v=offline-1">
   <script defer src="./practice.js?v=vitamin-d"></script>
 </head>
 <body id="top">
@@ -28,16 +28,17 @@
   <div class="hero">
     <div class="wrap intro">
       <section class="pitch" aria-labelledby="title">
-        <p class="eyebrow">Systematic reviews · Windows</p>
-        <h1 id="title">Screen studies<br><em>on your PC.</em></h1>
-        <p class="lead">Find duplicate references, review abstracts and full texts, and resolve decisions with your team. Work offline and keep your projects on your computer.</p>
+        <p class="eyebrow">Systematic reviews · Offline</p>
+        <h1 id="title">Screen studies<br><em>on your device.</em></h1>
+        <p class="lead">Find duplicate references, review abstracts and full texts, and resolve decisions with your team. Keep your projects on your device.</p>
         <div class="actions">
+          <a class="primary webapp" href="./app/">Open offline app <span aria-hidden="true">↗</span></a>
           <a class="primary" href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip">
             <svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="currentColor"><path d="M1 3l7.5-1v7H1zm9.5-1.3L19 .5V9h-8.5zM1 11h7.5v7L1 17zm9.5 0H19v8.5l-8.5-1.2z"/></svg>
             Download for Windows
           </a>
-          <a class="textlink" href="#practice">Try screening <span aria-hidden="true">→</span></a>
         </div>
+        <p class="fileinfo">In the web app, choose <b>Install</b> and wait for <b>Offline ready</b> before disconnecting. <a href="#web-app">How it works</a></p>
         <p class="fileinfo">Desktop 4.2 &nbsp;·&nbsp; ZIP, 14.0 MB &nbsp;·&nbsp; <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/SUPPORT.md#verify-your-download">Verify file</a></p>
       </section>
       <section class="demo" id="practice" tabindex="-1" aria-labelledby="demo-title">
@@ -77,9 +78,9 @@
     <div class="columns">
       <ol class="workflow">
         <li><h3>Bring your searches together</h3>
-          <p>Import RIS, PubMed NBIB, BibTeX, CSV or Excel files, or connect to local Zotero. Label each search and compare DOI, PMID and title matches.</p></li>
+          <p>Import RIS, PubMed NBIB, BibTeX, CSV or Excel files, or connect to local Zotero on Windows. Label each search and compare DOI, PMID and title matches.</p></li>
         <li><h3>Follow a paper’s references</h3>
-          <p>Paste a bibliography into Citation Explorer or use an optional online DOI lookup. Check for existing records and add only the references you select.</p></li>
+          <p>Paste a bibliography into Citation Explorer or use the optional online DOI lookup on Windows. Check for existing records and add only the references you select.</p></li>
         <li><h3>Screen with your team</h3>
           <p>Assign reviewers, highlight keywords and compare independent decisions. Resolve disagreements at the abstract and full-text stages.</p></li>
         <li><h3>Report your selection</h3>
@@ -128,7 +129,7 @@
   <section class="setup" id="setup" aria-labelledby="setup-title">
     <div class="wrap setup-inner">
       <div><p class="eyebrow">Getting started</p>
-        <h2 id="setup-title">Open your first project</h2>
+        <h2 id="setup-title">Set up NanoScreen on Windows</h2>
         <p>Choose a guest profile to try it. You can create separate local accounts for reviewers later.</p>
         <a class="primary" href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip">Download Windows ZIP <span aria-hidden="true">↓</span></a>
       </div>
@@ -143,9 +144,14 @@
   <section class="wrap faq" aria-labelledby="faq-title">
     <h2 id="faq-title">Common questions</h2>
     <div>
+      <details id="web-app" open><summary>Can I install NanoScreen without the Windows ZIP?</summary>
+        <p><a href="./app/">Open the offline web app</a> and choose <b>Install</b>. After the first online load, you can import files, screen studies, check citations and export reports offline. The app runs in your browser or in its own installed window. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/PWA.md">Read the installation and transfer guide</a>.</p></details>
+      <details><summary>Can I move a review between Windows and the web app?</summary>
+        <p>Export a complete project ZIP and import it on the other device. Use a reviewer decision file to return votes to the original project. Keep backups and use one main project. Changes do not sync automatically.</p></details>
       <details><summary>Why does the Windows app open a browser?</summary>
         <p>The browser displays a local service running on your PC. Routine screening works offline. The Windows package includes Python, and you can screen without a browser extension. Use <b>Quit</b> in NanoScreen when you finish.</p></details>
       <details><summary>Where are my projects stored?</summary>
+        <p>The offline web app stores projects in the current browser profile. Use the same website address each time. Clearing site data or losing the device can remove projects. Export ZIP backups regularly.</p>
         <p>The Windows app creates a <code>data</code> folder beside the executable. Protect this folder and any exported projects with appropriate Windows permissions. Online lookups and optional sharing can send information beyond your PC. The demo on this page uses fictional records and accepts no uploads.</p></details>
       <details><summary>How do I update safely?</summary>
         <p>Export a complete project copy, quit NanoScreen and back up the closed data folder. Extract the next version separately and check your imported work before removing the old installation. Follow the <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Privacy-and-updates.md">backup and update guide</a>.</p></details>
@@ -155,7 +161,7 @@
   </section>
 </main>
 <footer><div class="wrap foot">
-  <span>NanoScreen Desktop by <a href="https://focuswelllab.com/">Focuswell Lab</a></span>
+  <span>NanoScreen by <a href="https://focuswelllab.com/">Focuswell Lab</a></span>
   <a href="#top">Back to top ↑</a>
 </div></footer>
 </body>

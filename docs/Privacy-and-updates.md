@@ -2,6 +2,10 @@
 
 # Protect your work and update NanoScreen
 
+## Offline web app
+
+The [installable app](PWA.md) stores projects and attachments in IndexedDB in the current browser profile. Its service worker caches the app files. Visiting the site and checking for updates contact the web host. The app processes research files locally and has no project upload or sync service. Export a complete ZIP before clearing browser data, changing devices or switching site addresses.
+
 ## What stays on the PC
 
 NanoScreen runs a local service and uses your browser to show its interface. Routine screening works offline. You can download the Windows ZIP and use NanoScreen without a GitHub account.

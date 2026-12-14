@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#102a45">
+  <meta name="description" content="An offline workspace for systematic reviews. Screen, deduplicate and exchange projects with NanoScreen Desktop.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob:; object-src 'none'; frame-src 'none'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <title>NanoScreen · Local workspace</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./app.css">
+  <script defer src="./zip.js"></script>
+  <script defer src="./formats.js"></script>
+  <script defer src="./match.js"></script>
+  <script defer src="./flow.js"></script>
+  <script defer src="./project.js"></script>
+  <script defer src="./store.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <header>
+    <button id="navtoggle" class="mobile" aria-controls="side" aria-expanded="false" data-do="menu" aria-label="Menu">☰</button>
+    <button class="brand" data-do="home"><img src="./icon-192.png" width="37" height="37" alt=""><span>NanoScreen<small>Local workspace</small></span></button>
+    <span id="current"></span>
+    <span id="offline" role="status">Preparing offline access…</span>
+    <button id="install" data-do="install">Install</button>
+    <button data-do="help" title="Help and shortcuts" aria-label="Help and shortcuts">?</button>
+  </header>
+  <div id="shell">
+    <aside id="side" aria-label="Project navigation"></aside>
+    <main id="main" tabindex="-1"><p>Opening the workspace on this device…</p><noscript>Enable JavaScript to open NanoScreen.</noscript></main>
+  </div>
+  <dialog id="modal" aria-labelledby="dialog-title"></dialog>
+  <div id="notice" hidden role="status"></div>
+</body>
+</html>

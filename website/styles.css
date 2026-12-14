@@ -171,3 +171,9 @@ footer {border-top:1px solid var(--line)}
   .choices button {font-size:.85rem}
   .choices {gap:.3rem}
 }
+
+.primary.webapp{background:#007361}
+.primary.webapp:hover{background:#00584b}
+.pitch .actions{gap:.7rem}
+.pitch .primary{padding-inline:1rem}
+.pitch .fileinfo+.fileinfo{margin-top:.42rem}
