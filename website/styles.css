@@ -107,7 +107,7 @@ kbd {font:600 .75rem/1.1 "Segoe UI",sans-serif;display:inline-block;margin-left:
 .release {display:flex;flex-direction:column;align-items:flex-start;border:1px solid #3d5b76;border-radius:16px;padding:clamp(1.3rem,3vw,2.1rem);background:#153450;min-width:0}
 .release h3 {font-size:1.5rem}
 .release h3 span {font-size:.94rem;color:#9af0dd;font-weight:600;margin-left:.4rem;letter-spacing:.02em}
-.setup .release .release-meta {font-size:.88rem;margin:.55rem 0 0;color:#bed6ec}
+.setup .release .release-meta {max-width:100%;font-size:.88rem;margin:.55rem 0 0;color:#bed6ec}
 .release .steps {margin:1.6rem 0;font-size:.97rem}
 .release .steps li {padding-left:2.25rem}
 .release-help {margin-top:auto;font-size:.93rem;font-weight:600}
@@ -193,3 +193,10 @@ footer {border-top:1px solid var(--line)}
 .pitch .extension-link {font-size:.92rem}
 .pitch .extension-link a:first-child {color:var(--blue);font-weight:650}
 .release .steps li+li::before {top:1.25rem}
+
+@supports (grid-template-rows:subgrid) {
+  @media (min-width:881px) {
+    .release {display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0;justify-items:start;align-items:start}
+    .release-help {align-self:end}
+  }
+}
