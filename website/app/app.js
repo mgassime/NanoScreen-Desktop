@@ -464,12 +464,12 @@
   }
   function exchange(){
     return title('Import & export')+
-      panel(`<h2>Transfer to Windows or another device</h2>`+
+      panel(`<h2>Share files with Windows or Chrome</h2>`+
         (single()?note('This is an assigned project. Return your decision file to the person who sent it.'):
         note('Use a complete ZIP for all records, decisions, settings, PDFs and original files. Lightweight JSON omits attachments. Open a complete transfer as a new project or independent copy on Windows to carry over all details.'))+
         bar(manage()?btn('pack','Complete ZIP','complete','primary')+btn('pack','Lightweight JSON','lightweight'):'',!locked()?btn('pack','Decisions · '+user,'decisions',single()?'primary':''):'')+
         (manage()?bar(btn('importProject','Open project / merge decisions'),btn('importRefs','Import references'),btn('assign','Send reviewer assignment')):'')+
-        note('Keep backups in a safe place. Files may contain private information. Transfers do not sync devices.'))+
+        note('Share files only with the intended reviewer. The apps keep separate local copies. Signed team files open in NanoScreen 5 for Windows.'))+
       (single()?'':panel('<h2>Citations</h2>'+bar(select('subset','Records',[['active','All active'],['eligible','Passed title screening'],['included','Included reports'],['all','All with duplicates']]),...['csv','ris','bib','nbib'].map(k=>btn('citations',k.toUpperCase(),k))))+
       panel('<h2>Analysis tables</h2>'+bar(...Object.entries({reviews:'Votes & notes',resolutions:'Resolutions',reports:'Extraction & bias',batches:'Sources',searches:'Search log',flow:'PRISMA counts',audit:'Activity'}).map(([k,label])=>btn('csv',label+' CSV',k)))));
   }
@@ -482,6 +482,7 @@
   }
   async function importProject(){
     const file=$('projectFile').files[0];
+    if(file && /\.ns(assign|votes|resolve|receipt|update|user|profile|refs|team)$/i.test(file.name))throw Error('Open this team file in NanoScreen 5 for Windows under Team collaboration → Open files.');
     const {data,files:assets}=await P.read(await readFile(file,512));
     if(data.mode!=='decisions'){
       if(!confirm(`Open “${data.project.name}” with ${data.records.length} records and ${assets.size} attachments as a separate local project?`))return;
@@ -519,7 +520,7 @@
   function showHelp(){
     popup('NanoScreen help',`<h3>Screening shortcuts</h3><p><kbd>I</kbd> Include &nbsp; <kbd>E</kbd> Exclude &nbsp; <kbd>M</kbd> Maybe</p><p><kbd>B</kbd> Bookmark &nbsp; <kbd>F</kbd> Flag &nbsp; <kbd>U</kbd> Undo last vote</p><p><kbd>←</kbd> Previous &nbsp; <kbd>→</kbd> Next &nbsp; <kbd>?</kbd> Help</p>
       <p>Use I, E and M in Citation Explorer to include, skip or defer a citation. Shortcuts pause while you type. Save notes or cast a vote before moving on.</p>
-      <h3>Moving work between devices</h3><p>From Windows, export a complete project ZIP or compress the folder containing project.nanoscreen, Sources and PDFs together. Use Import project here. For the return trip, choose Import & export and download a complete ZIP. Open it in Desktop as a project or an independent copy.</p>
+      <h3>Moving work between devices</h3><p>On Windows, use Open &amp; share to export a complete project ZIP. In the Chrome extension, choose Export &amp; backup → Complete project ZIP. Use Import project here. For the return trip, choose Import &amp; export → Complete ZIP. Keep the original project ID when you plan to merge decisions.</p>
       <p>To return one reviewer’s votes, import their decision file into the original project with matching IDs. Project transfers are manual. Separate origins and browser profiles have separate storage.</p>
       <h3>Local use</h3><p>Wait for Offline ready before disconnecting. Protect your device and export regular backups. Reviewer names organize votes and do not provide password protection.</p>`);
   }
@@ -574,8 +575,8 @@
           await save('Source updated.');draw();
         }break;
       }
-      case 'importProject':popup('Import project',fileInput('projectFile','Windows project ZIP, .nanoscreen or JSON','.zip,.json,.nanoscreen')+
-        note('Choose the exported project, not the Windows installer. To retain attachments, include the complete project folder in a ZIP. To merge decisions, open the matching project first.'),btn('openFile','Review file','','primary'));break;
+      case 'importProject':popup('Import project',fileInput('projectFile','Project ZIP, .nanoscreen or JSON','.zip,.json,.nanoscreen')+
+        note('Choose a project export from Windows, Chrome or the web app. A complete project ZIP includes attachments. Open the matching project first to merge decisions. Use Team collaboration on Windows for signed assignments and returns.'),btn('openFile','Review file','','primary'));break;
       case 'openFile':return importProject();
       case 'merge':return merge();
       case 'importRefs':popup('Import references',fileInput('refs','Citation file up to 32 MB','.csv,.tsv,.ris,.nbib,.medline,.enw,.ciw,.bib,.bibtex,.json,.xml,.xlsx,.txt')+

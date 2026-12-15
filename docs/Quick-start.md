@@ -2,16 +2,39 @@
 
 # Screen your first references
 
-[Try three fictional abstracts online](https://nanoscreen-desktop.pages.dev/#practice) or use the Windows app to practice importing, deduplicating and screening the full sample.
+[Try three fictional abstracts online](https://nanoscreen.focuswelllab.com/#practice) or use the Windows app to practice importing, deduplicating and screening the full sample.
 
 ## Open NanoScreen on Windows
 
-1. [Download NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip). You can [verify the ZIP checksum](../SUPPORT.md#verify-your-download) before extracting the files.
+1. [Download NanoScreen 5.0.1 for Windows](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip). You can [verify the ZIP checksum](../SUPPORT.md#verify-your-download) before extracting the files.
 2. Right-click **NanoScreen-Windows.zip** in File Explorer and choose **Extract All**. Select a new writable folder outside any live cloud sync folder.
 3. Open the extracted folder and run **NanoScreen.exe**. Leave the `_internal` folder next to it. The packaged app includes its Python runtime.
-4. Chrome or your default browser opens a local page. Keep the console window open while working. Use **Quit** in NanoScreen when finished.
+4. Chrome or your default browser opens a local page. No extension is required. Keep the console window open while working. Use **Quit** in NanoScreen when finished.
 
 > If you receive a security warning, verify the source of the download and follow your organization's software policy. Do not disable your security tools.
+
+## Install the Chrome extension
+
+For an existing installation, [back up your work and update in place](Privacy-and-updates.md#update-the-chrome-extension). For a first installation in desktop Chrome 114 or later, follow these steps.
+
+1. [Download NanoScreen 3.2.3 for Chrome](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/NanoScreen_Chrome_3_2_3.zip). Extract the ZIP to a permanent folder.
+2. Open `chrome://extensions`, turn on **Developer mode**, choose **Load unpacked** and select the folder containing `manifest.json`.
+3. From the NanoScreen toolbar icon, choose **Open workspace**. On an article page, choose **Capture references** to preview citations, edit fields and save selected items to a Chrome project or CSV.
+
+## Exchange work by file
+
+Windows, the Chrome extension and the [offline web app](PWA.md) store separate copies. Nothing synchronizes automatically. Keep one original project.
+
+**For a Chrome reviewer working on a Windows project**
+
+1. In Windows, choose **Open & share → Share a copy → Blinded reviewer**. Enter the exact signed-in Chrome reviewer label, such as `Alex Lee (@alex)`. Choose JSON and **Download package**. Check the assignment first. A new external reviewer name receives all active references.
+2. In Chrome, sign in as that reviewer. Select **Open & share → Import project or backup**, choose the JSON and select **Inspect & restore**. Guests and mismatched accounts get read-only access.
+3. After screening, select **Open & share → Return decisions JSON** and send the small file to the manager.
+4. In Windows, choose **Open & share → Open or merge**. Select the return, then **Inspect project → Preview merge**. Check the reviewer and changes before choosing **Back up & merge**.
+
+**For teams using Windows 5 on both ends**
+
+Sign in with personal accounts and open **Team collaboration**. Reviewers share their ID from **My profile & contacts**. The coordinator adds them in **Review team** and creates signed assignments in **Assignments**. Reviewers use **Open files**, work under **Shared with me** and choose **Send my decisions**. The coordinator reviews returns in **Open files**. Signed assignments, decision files and receipts require Windows 5.
 
 ## Practice with a global vitamin D review
 

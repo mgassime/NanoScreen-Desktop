@@ -4,12 +4,12 @@
 
 <h1 align="center">NanoScreen Desktop</h1>
 
-<p align="center"><strong>Offline systematic review screening for Windows and the web</strong><br>
+<p align="center"><strong>Offline systematic review screening for Windows, Chrome and the web</strong><br>
   A local workspace for researchers and review teams from <a href="https://focuswelllab.com/">Focuswell Lab</a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip"><img src="assets/windows.svg" width="284" alt="Download NanoScreen for Windows (ZIP)"></a>
+  <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip"><img src="assets/windows.svg" width="284" alt="Download NanoScreen 5.0.1 for Windows x64 (ZIP)"></a>
 </p>
 
 <p align="center">
@@ -19,17 +19,23 @@
   <a href="SUPPORT.md">Help</a>
 </p>
 
-**[Open the installable offline app](https://nanoscreen.focuswelllab.com/app/)** · [Installation, backups and project transfers](docs/PWA.md)
+## Downloads
 
-Start in a browser or install the web app. Wait for **Offline ready** before disconnecting. Projects stay in this browser profile until you export a copy. Back up important work regularly.
+| Edition | Get NanoScreen | First steps |
+| --- | --- | --- |
+| Windows 5.0.1 · x64 | [Download the portable EXE in a ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip) · 15.2 MB | Choose **Extract All**. Open **NanoScreen.exe** with the `_internal` folder beside it. Python is included. |
+| Chrome extension 3.2.3 | [Download the extension ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/NanoScreen_Chrome_3_2_3.zip) · 209 KB | Extract to a permanent folder and [load the unpacked extension](docs/Quick-start.md#install-the-chrome-extension). For an existing copy, [update in place](docs/Privacy-and-updates.md#update-the-chrome-extension). |
+| Offline web app | [Open in your browser](https://nanoscreen.focuswelllab.com/app/) | Select **Install** if available. Wait for **Offline ready** before disconnecting. [Read the web app guide](docs/PWA.md). |
 
-## Windows edition
+[Release notes](docs/Release-5.0.1.md) · [Verify the downloads](SUPPORT.md#verify-your-download) · [Back up and update](docs/Privacy-and-updates.md) · [Share projects and decisions](docs/Quick-start.md#exchange-work-by-file)
 
-Import database search results, identify duplicate records, screen titles and full texts, and prepare a PRISMA flow diagram. Work offline on your PC with a guest profile or separate local reviewer accounts.
+## What changed
 
-**[NanoScreen-Windows.zip](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip)** &nbsp; · &nbsp; Version 4.2 &nbsp; · &nbsp; 14.0 MB &nbsp; · &nbsp; [Verify the download](SUPPORT.md#verify-your-download)
+The Windows application and Chrome extension run independently. Each edition keeps its own local profiles and projects. There is no pairing step or automatic synchronization. The Windows application can open in Chrome without an extension.
 
-Right-click the ZIP in File Explorer and choose **Extract All**. Open the extracted folder and run **NanoScreen.exe**. Keep the `_internal` folder beside it. The app includes its Python runtime.
+- **Windows teams** can assign records by reviewer ID, exchange signed files offline, review returned votes and issue receipts. Sign in to **Team collaboration** on Windows 5 for this workflow.
+- **Chrome users** can capture citations, check for duplicates and save selected articles locally or as CSV.
+- **Across editions**, move a complete project ZIP or a lightweight JSON. For independent screening, send a blinded reviewer JSON and merge the small decision return into the original project. Keep the original project ID.
 
 ## From search results to included studies
 
@@ -45,7 +51,7 @@ Right-click the ZIP in File Explorer and choose **Extract All**. Open the extrac
 
 ## Try a global vitamin D review
 
-[Screen three abstracts in your browser](https://nanoscreen-desktop.pages.dev/#practice) or [download the practice CSV](https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv) for NanoScreen Desktop. These fictional records are adapted from the vitamin D training exercises. They are for practice only.
+[Screen three abstracts in your browser](https://nanoscreen.focuswelllab.com/#practice) or [download the practice CSV](https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv) for NanoScreen Desktop. These fictional records are adapted from the vitamin D training exercises. They are for practice only.
 
 The review asks whether vitamin D affects cardiometabolic outcomes in adults. Randomized trials from any location are eligible if the comparison isolates the effect of vitamin D.
 
@@ -55,7 +61,7 @@ The review asks whether vitamin D affects cardiometabolic outcomes in adults. Ra
 | Screen seven titles and abstracts | Distinguish randomized trials from observational studies. Flag unclear allocation for a closer look. |
 | Discuss a disagreement | In D07, both groups exercised. Does that prevent you from assessing vitamin D separately? |
 
-[Follow the desktop exercise](docs/Quick-start.md#practice-with-a-global-vitamin-d-review) · [Check the suggested decisions](https://nanoscreen-desktop.pages.dev/#training)
+[Follow the desktop exercise](docs/Quick-start.md#practice-with-a-global-vitamin-d-review) · [Check the suggested decisions](https://nanoscreen.focuswelllab.com/#training)
 
 ### Screening shortcuts
 
@@ -82,7 +88,7 @@ Choose **Continue as guest** to try the app. Separate local accounts help identi
 <details>
 <summary><strong>How do I update without losing a review?</strong></summary>
 
-Export a **Complete project** copy first, quit NanoScreen and back up the closed data folder. Extract the next version separately and verify the imported project before retiring the old folder. See the [backup and update guide](docs/Privacy-and-updates.md).
+Export a **Complete project** copy first. On Windows, save team profiles and history separately, quit NanoScreen and back up the closed data folder. Extract the new release separately. For an unpacked extension, preserve the installation path and reload the existing entry in Chrome. See the [backup and update guide](docs/Privacy-and-updates.md).
 
 </details>
 

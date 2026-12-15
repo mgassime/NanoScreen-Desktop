@@ -6,7 +6,17 @@
 
 The [installable app](PWA.md) stores projects and attachments in IndexedDB in the current browser profile. Its service worker caches the app files. Visiting the site and checking for updates contact the web host. The app processes research files locally and has no project upload or sync service. Export a complete ZIP before clearing browser data, changing devices or switching site addresses.
 
-## What stays on the PC
+## Update the Chrome extension
+
+The extension keeps its projects, attachments, accounts and settings in the current Chrome profile, separate from Windows and the web app. Removing the extension deletes its local workspace. A project backup omits local accounts, assignments, settings and drafts.
+
+1. Save pending work. For each project you manage, choose **Export & backup → Chrome project backup → Download ZIP**. Keep PDFs included. For assigned work, export your own decisions under **Open & share**.
+2. Close NanoScreen tabs. If you installed the unpacked extension, [download Chrome 3.2.3](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/NanoScreen_Chrome_3_2_3.zip) and extract it separately. Keep a copy of the old program folder. Replace its contents with the extracted files, keeping `manifest.json` at the same path.
+3. In the same Chrome profile, open `chrome://extensions` and choose **Reload** on the existing NanoScreen entry. Keep the extension installed throughout. Check the version and your reviews before discarding backups.
+
+If you installed from the Chrome Web Store, use its update process. An unpacked copy can have a different extension ID and a separate workspace.
+
+## Windows project storage
 
 NanoScreen runs a local service and uses your browser to show its interface. Routine screening works offline. You can download the Windows ZIP and use NanoScreen without a GitHub account.
 
@@ -21,10 +31,12 @@ The Windows package creates a **data** folder beside the executable. It contains
 ## Before moving or upgrading
 
 1. In each project, select **Open & share → Share a copy → Complete project**. Store the exported ZIP in a separate, protected location.
-2. Choose **Quit**. Back up the closed **data** folder and any separately stored project folders. Keep the original installation intact.
-3. [Download the Windows ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip) and choose **Extract All**. Use a new writable folder. Keep each executable together with its own `_internal` folder.
-4. Open the new copy and select the intended local profile. Select **Open or import project**, choose the complete project ZIP, then **Inspect project** and **Import into my workspace**.
-5. Compare reference totals, screening decisions, notes and attached PDFs with the original project. Check local reviewer access and assignments. Keep a verified backup.
+2. If you use Windows 5 **Team collaboration**, open its **Export & backup** page. Each reviewer should choose **Back up my profile** and include received assignments, decisions and receipts. Coordinators should also choose **Back up team** for each project. Protect these encrypted backups and keep the passwords separately. A project ZIP omits personal signing keys and collaboration history.
+3. Choose **Quit**. Back up the closed **data** folder and any separately stored project folders. Keep the original installation intact.
+4. [Download the Windows ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip) and choose **Extract All**. Use a new writable folder. Keep each executable together with its own `_internal` folder.
+5. Open the new copy and sign in with the intended local account. Choose **Open & share → Open or merge**, select the complete project ZIP, then **Inspect project → Import into my workspace**. Keep the original project ID for future returns. **Make independent copy** creates new IDs.
+6. To recover a Windows 5 team, open the restored original project. In **Team collaboration → Open files**, restore the coordinator's profile first, then the matching team history. Reviewers can restore their own profile backups on their own accounts.
+7. Compare reference totals, screening decisions, notes and attached PDFs with the original project. Check local reviewer access and assignments. Keep a verified backup.
 
 A project export transfers review work. Local passwords and personal settings stay with the original installation. If you see an empty dashboard after updating, check the folder and account you opened before creating another project.
 

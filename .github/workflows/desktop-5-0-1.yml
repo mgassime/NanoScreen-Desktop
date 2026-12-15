@@ -1,0 +1,46 @@
+name: Publish NanoScreen Desktop 5.0.1
+on:
+  push:
+    branches: [main]
+    paths: [.github/workflows/desktop-5-0-1.yml]
+permissions:
+  contents: read
+jobs:
+  release:
+    if: github.repository == 'mgassime/NanoScreen-Desktop'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the public downloads
+        run: |
+          set -euo pipefail
+          cd website/downloads
+          sha256sum --check SHA256SUMS.txt
+          cmp ../../assets/NanoScreen-Windows.zip NanoScreen-Windows.zip
+          unzip -tq NanoScreen-Windows.zip
+          unzip -tq NanoScreen_Chrome_3_2_3.zip
+          unzip -Z1 NanoScreen-Windows.zip > "$RUNNER_TEMP/entries.txt"
+          grep -Fxq 'NanoScreen/NanoScreen.exe' "$RUNNER_TEMP/entries.txt"
+          if grep -Eiq '\.(py|pyw|ipynb|sqlite3|bat|db|nsprofile|nsteam)$' "$RUNNER_TEMP/entries.txt"; then
+            echo "Unexpected content in the Windows archive"
+            exit 1
+          fi
+          unzip -p NanoScreen_Chrome_3_2_3.zip manifest.json | jq -e '.version == "3.2.3" and (.permissions | index("nativeMessaging") == null)'
+      - name: Release only the verified ZIPs and checksums
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v5.0.1 >/dev/null 2>&1; then
+            echo 'The release already exists. Existing files will be preserved.'
+            exit 0
+          fi
+          gh release create v5.0.1 --target "$GITHUB_SHA" --latest \
+            --title 'NanoScreen for Windows 5.0.1 and Chrome 3.2.3' \
+            --notes-file docs/Release-5.0.1.md \
+            website/downloads/NanoScreen-Windows.zip website/downloads/NanoScreen_Chrome_3_2_3.zip website/downloads/SHA256SUMS.txt

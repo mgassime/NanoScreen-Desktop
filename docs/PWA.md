@@ -15,6 +15,8 @@ Use the same address every time. The custom domain and the pages.dev address hav
 
 ## Move a project
 
+Use standard project ZIPs and JSON files with the web app. Signed Windows 5 team files (`.nsassign`, `.nsvotes` and `.nsreceipt`) open in **Team collaboration** on Windows. See [how to share work by file](Quick-start.md#exchange-work-by-file) for the Chrome extension.
+
 | Direction | Steps |
 | --- | --- |
 | Windows to web app | In Desktop, export the review as a complete project. If the export is a folder, compress the folder with **project.nanoscreen**, **PDFs** and **Sources** together. In the web app select **Import project**, choose the ZIP, check the record and attachment counts, then open it. |

@@ -1,6 +1,6 @@
 /* Cache only this app's own files. Project data lives in IndexedDB. */
 'use strict';
-const version='nanoscreen-pwa-1.0.0';
+const version='nanoscreen-pwa-1.0.1';
 const paths=['./','./app.css','./app.js','./formats.js','./zip.js','./project.js',
   './store.js','./match.js','./flow.js','./manifest.webmanifest','./icon-192.png',
   './icon-512.png','./maskable-512.png'];

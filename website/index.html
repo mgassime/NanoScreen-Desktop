@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NanoScreen | Offline systematic review screening</title>
-  <meta name="description" content="Screen studies offline with NanoScreen. Install the web app, transfer projects to Windows or try a global vitamin D review.">
+  <meta name="description" content="Download NanoScreen for Windows or Chrome, or open the offline web app. Screen studies, exchange reviewer decisions by file and prepare a PRISMA flow diagram.">
   <meta name="theme-color" content="#102c48">
-  <meta property="og:title" content="NanoScreen for Windows and the web">
+  <meta property="og:title" content="NanoScreen for Windows, Chrome and the web">
   <meta property="og:description" content="From imported references to a PRISMA diagram, keep your systematic review on your device.">
   <meta property="og:type" content="website">
   <link rel="icon" href="./images/nanoscreen.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css?v=offline-1">
+  <link rel="stylesheet" href="./styles.css?v=desktop501">
   <script defer src="./practice.js?v=vitamin-d"></script>
 </head>
 <body id="top">
@@ -19,7 +19,7 @@
   <a class="brand" href="#top"><img src="./images/nanoscreen.png" width="42" height="42" alt=""><span>NanoScreen<small>Focuswell Lab</small></span></a>
   <nav aria-label="Main">
     <a href="#features">Features</a>
-    <a href="#setup">Setup</a>
+    <a href="#setup">Downloads</a>
     <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Quick-start.md">User guide</a>
     <a class="repo" href="https://github.com/mgassime/NanoScreen-Desktop">GitHub <span aria-hidden="true">↗</span></a>
   </nav>
@@ -30,16 +30,13 @@
       <section class="pitch" aria-labelledby="title">
         <p class="eyebrow">Systematic reviews · Offline</p>
         <h1 id="title">Screen studies<br><em>on your device.</em></h1>
-        <p class="lead">Find duplicate references, review abstracts and full texts, and resolve decisions with your team. Keep your projects on your device.</p>
+        <p class="lead">Find duplicates, screen abstracts and full texts, and resolve disagreements with your team. Share decisions by file, even when you work offline.</p>
         <div class="actions">
-          <a class="primary webapp" href="./app/">Open offline app <span aria-hidden="true">↗</span></a>
-          <a class="primary" href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip">
-            <svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="currentColor"><path d="M1 3l7.5-1v7H1zm9.5-1.3L19 .5V9h-8.5zM1 11h7.5v7L1 17zm9.5 0H19v8.5l-8.5-1.2z"/></svg>
-            Download for Windows
-          </a>
+          <a class="primary" href="./downloads/NanoScreen-Windows.zip?v=5.0.1" download="NanoScreen-Windows.zip"><svg aria-hidden="true" width="19" height="19" viewBox="0 0 20 20" fill="currentColor"><path d="M1 3l7.5-1v7H1zm9.5-1.3L19 .5V9h-8.5zM1 11h7.5v7L1 17zm9.5 0H19v8.5l-8.5-1.2z"/></svg> Download for Windows</a>
+          <a class="primary webapp" href="./app/">Open web app <span aria-hidden="true">↗</span></a>
         </div>
-        <p class="fileinfo">In the web app, choose <b>Install</b> and wait for <b>Offline ready</b> before disconnecting. <a href="#web-app">How it works</a></p>
-        <p class="fileinfo">Desktop 4.2 &nbsp;·&nbsp; ZIP, 14.0 MB &nbsp;·&nbsp; <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/SUPPORT.md#verify-your-download">Verify file</a></p>
+        <p class="fileinfo">Windows 5.0.1 &nbsp;·&nbsp; x64 &nbsp;·&nbsp; ZIP, 15.2 MB &nbsp;·&nbsp; <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/SUPPORT.md#verify-your-download">Verify download</a></p>
+        <p class="fileinfo extension-link"><a href="./downloads/NanoScreen_Chrome_3_2_3.zip" download>Chrome extension 3.2.3 <span aria-hidden="true">↓</span></a> &nbsp;·&nbsp; <a href="#setup">Installation guide</a></p>
       </section>
       <section class="demo" id="practice" tabindex="-1" aria-labelledby="demo-title">
         <div class="demo-top">
@@ -82,7 +79,7 @@
         <li><h3>Follow a paper’s references</h3>
           <p>Paste a bibliography into Citation Explorer or use the optional online DOI lookup on Windows. Check for existing records and add only the references you select.</p></li>
         <li><h3>Screen with your team</h3>
-          <p>Assign reviewers, highlight keywords and compare independent decisions. Resolve disagreements at the abstract and full-text stages.</p></li>
+          <p>Assign records in Windows, send blinded assignments and collect small decision files. Compare reviewers and resolve conflicts at both screening stages.</p></li>
         <li><h3>Report your selection</h3>
           <p>Link reports to studies, record full-text exclusions and check the counts in your draft PRISMA diagram. Export a PNG, PDF or editable SVG.</p></li>
       </ol>
@@ -127,17 +124,38 @@
   </section>
 
   <section class="setup" id="setup" aria-labelledby="setup-title">
-    <div class="wrap setup-inner">
-      <div><p class="eyebrow">Getting started</p>
-        <h2 id="setup-title">Set up NanoScreen on Windows</h2>
-        <p>Choose a guest profile to try it. You can create separate local accounts for reviewers later.</p>
-        <a class="primary" href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip">Download Windows ZIP <span aria-hidden="true">↓</span></a>
+    <div class="wrap setup-inner" id="downloads">
+      <div class="release-heading">
+        <p class="eyebrow">Downloads</p>
+        <h2 id="setup-title">Choose your edition</h2>
+        <p>Each edition keeps its own workspace. Move reviews and return decisions through <b>Open &amp; share</b>. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Quick-start.md#exchange-work-by-file">See how to exchange files</a>.</p>
       </div>
-      <ol class="steps">
-        <li><strong>Extract the ZIP.</strong> Right-click <code>NanoScreen-Windows.zip</code> and choose <b>Extract All</b>. Pick a writable folder outside cloud sync.</li>
-        <li><strong>Launch NanoScreen.</strong> Run <code>NanoScreen.exe</code> with the <code>_internal</code> folder beside it. Leave the console open while you work in your browser.</li>
-        <li><strong>Try the vitamin D review.</strong> Select <b>Continue as guest</b>, then <b>New project</b>. Choose <b>Import references</b> and open the <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">practice CSV</a>.</li>
-      </ol>
+      <section class="release" aria-labelledby="win-title">
+        <h3 id="win-title">Windows <span>5.0.1</span></h3>
+        <p class="release-meta">Portable EXE · 64-bit Windows · 15.2 MB</p>
+        <p>Manage a review, assign records to reviewers and import signed decisions. Python is included.</p>
+        <a class="primary" href="./downloads/NanoScreen-Windows.zip?v=5.0.1" download="NanoScreen-Windows.zip">Download Windows ZIP <span aria-hidden="true">↓</span></a>
+        <ol class="steps">
+          <li>Choose <b>Extract All</b> and select a new writable folder.</li>
+          <li>Open <code>NanoScreen.exe</code> with <code>_internal</code> beside it. Leave the console open and use <b>Quit</b> when finished.</li>
+        </ol>
+        <a class="release-help" href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Privacy-and-updates.md#before-moving-or-upgrading">Move an existing Windows review <span aria-hidden="true">↗</span></a>
+      </section>
+      <section class="release" aria-labelledby="chrome-title">
+        <h3 id="chrome-title">Chrome extension <span>3.2.3</span></h3>
+        <p class="release-meta">Unpacked extension · Desktop Chrome 114+ · 209 KB</p>
+        <p>Capture references from article pages, save selected citations as CSV and screen projects in Chrome.</p>
+        <a class="primary" href="./downloads/NanoScreen_Chrome_3_2_3.zip" download>Download Chrome ZIP <span aria-hidden="true">↓</span></a>
+        <ol class="steps">
+          <li>Extract the ZIP to a permanent folder. Open <code>chrome://extensions</code>.</li>
+          <li>For a first install, enable <b>Developer mode</b>, choose <b>Load unpacked</b> and select the folder containing <code>manifest.json</code>.</li>
+        </ol>
+        <a class="release-help" href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Privacy-and-updates.md#update-the-chrome-extension">Update an existing extension in place <span aria-hidden="true">↗</span></a>
+      </section>
+      <div class="release-web">
+        <div><h3>Offline web app</h3><p>Choose <b>Install</b> in the app and wait for <b>Offline ready</b> before disconnecting.</p></div>
+        <a class="primary" href="./app/">Open web app <span aria-hidden="true">↗</span></a>
+      </div>
     </div>
   </section>
 
@@ -146,6 +164,8 @@
     <div>
       <details id="web-app" open><summary>Can I install NanoScreen without the Windows ZIP?</summary>
         <p><a href="./app/">Open the offline web app</a> and choose <b>Install</b>. After the first online load, you can import files, screen studies, check citations and export reports offline. The app runs in your browser or in its own installed window. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/PWA.md">Read the installation and transfer guide</a>.</p></details>
+      <details><summary>Does the Chrome extension connect to Windows?</summary>
+        <p>No. Each app runs independently. To share a project, export a complete ZIP or lightweight JSON. For a blinded review, enter the reviewer’s exact Chrome account label on Windows and send a <b>Blinded reviewer</b> JSON. The reviewer can use <b>Return decisions JSON</b> to send just their work back. Signed assignments and receipts require Windows 5 at both ends. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Quick-start.md#exchange-work-by-file">File sharing guide</a>.</p></details>
       <details><summary>Can I move a review between Windows and the web app?</summary>
         <p>Export a complete project ZIP and import it on the other device. Use a reviewer decision file to return votes to the original project. Keep backups and use one main project. Changes do not sync automatically.</p></details>
       <details><summary>Why does the Windows app open a browser?</summary>
@@ -154,7 +174,7 @@
         <p>The offline web app stores projects in the current browser profile. Use the same website address each time. Clearing site data or losing the device can remove projects. Export ZIP backups regularly.</p>
         <p>The Windows app creates a <code>data</code> folder beside the executable. Protect this folder and any exported projects with appropriate Windows permissions. Online lookups and optional sharing can send information beyond your PC. The demo on this page uses fictional records and accepts no uploads.</p></details>
       <details><summary>How do I update safely?</summary>
-        <p>Export a complete project copy, quit NanoScreen and back up the closed data folder. Extract the next version separately and check your imported work before removing the old installation. Follow the <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Privacy-and-updates.md">backup and update guide</a>.</p></details>
+        <p>Export your projects first. On Windows, back up team profiles and history separately, quit the app and copy the closed data folder. Extract the new version separately. For an unpacked Chrome extension, back up your projects, replace the program files at the same path and reload the existing extension. Uninstalling it can erase local work. Follow the <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Privacy-and-updates.md">backup and update guide</a>.</p></details>
       <details><summary>Where can I get help?</summary>
         <p>Follow the <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Quick-start.md">quick start</a> or <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/SUPPORT.md">troubleshooting guide</a>. To <a href="https://github.com/mgassime/NanoScreen-Desktop/issues/new/choose">report a problem</a>, use fictional examples. GitHub issues are public.</p></details>
     </div>
