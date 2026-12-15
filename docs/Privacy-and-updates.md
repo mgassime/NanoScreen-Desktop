@@ -2,13 +2,25 @@
 
 # Protect your work and update NanoScreen
 
+## Android Preview 1.1
+
+The [Android preview](https://nanoscreen.focuswelllab.com/#android) is test-signed and awaits device testing. **Use fictional data only.** Projects, local accounts and attachments stay in app-private storage. The optional Crossref lookup asks before sending a DOI. External links open in your browser.
+
+Preview 1.1 installs alongside Preview 1.0 and starts with an empty workspace. Clearing app data or uninstalling removes local projects and snapshots.
+
+1. Before changing installations, save **Open & share → Backups → Complete ZIP** outside the app. This includes original imports and PDFs. JSON and internal snapshots omit attachments.
+2. For signed exchanges with Windows 5.0.1, save **Team collaboration → Export & backup → Back up my profile** separately. Coordinators also need **Back up team**. Protect both encrypted backups and keep the passwords separately.
+3. [Verify the APK](../SUPPORT.md#verify-your-download) and follow the [Android guide](Android.md). Import the ZIP using **Open & share → Open or merge → Inspect project → Import into my workspace**. Restore the profile, then the matching team history. Check record counts, decisions and attachments before removing the old copy.
+
+Signing identifies a profile. Anyone with an unencrypted signed file can read it. Verify new reviewer IDs through a trusted channel and share any file password separately.
+
 ## Offline web app
 
 The [installable app](PWA.md) stores projects and attachments in IndexedDB in the current browser profile. Its service worker caches the app files. Visiting the site and checking for updates contact the web host. The app processes research files locally and has no project upload or sync service. Export a complete ZIP before clearing browser data, changing devices or switching site addresses.
 
 ## Update the Chrome extension
 
-The extension keeps its projects, attachments, accounts and settings in the current Chrome profile, separate from Windows and the web app. Removing the extension deletes its local workspace. A project backup omits local accounts, assignments, settings and drafts.
+The extension keeps its projects, attachments, accounts and settings in the current Chrome profile, separate from the other editions. Removing the extension deletes its local workspace. A project backup omits local accounts, assignments, settings and drafts.
 
 1. Save pending work. For each project you manage, choose **Export & backup → Chrome project backup → Download ZIP**. Keep PDFs included. For assigned work, export your own decisions under **Open & share**.
 2. Close NanoScreen tabs. If you installed the unpacked extension, [download Chrome 3.2.3](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/NanoScreen_Chrome_3_2_3.zip) and extract it separately. Keep a copy of the old program folder. Replace its contents with the extracted files, keeping `manifest.json` at the same path.
@@ -29,6 +41,8 @@ The Windows package creates a **data** folder beside the executable. It contains
 - Avoid working on a live database in a synced folder or opening the same working files from two installations.
 
 ## Before moving or upgrading
+
+Follow these steps for the portable Windows edition.
 
 1. In each project, select **Open & share → Share a copy → Complete project**. Store the exported ZIP in a separate, protected location.
 2. If you use Windows 5 **Team collaboration**, open its **Export & backup** page. Each reviewer should choose **Back up my profile** and include received assignments, decisions and receipts. Coordinators should also choose **Back up team** for each project. Protect these encrypted backups and keep the passwords separately. A project ZIP omits personal signing keys and collaboration history.

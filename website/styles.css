@@ -102,12 +102,12 @@ kbd {font:600 .75rem/1.1 "Segoe UI",sans-serif;display:inline-block;margin-left:
 .sample-link {display:inline-flex;align-items:center;gap:.6rem;padding:1rem var(--inset);font-size:.94rem;font-weight:600}
 .setup {background:#102c48;color:white}
 .setup-inner {grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:1.5rem}
-.release-heading,.release-web {grid-column:1/-1}
-.release-heading a,.release-help {color:#9af0dd}
+.release-heading,.release-web,.android {grid-column:1/-1}
+.release-heading a,.release-help,#android-status a {color:#9af0dd}
 .release {display:flex;flex-direction:column;align-items:flex-start;border:1px solid #3d5b76;border-radius:16px;padding:clamp(1.3rem,3vw,2.1rem);background:#153450;min-width:0}
-.release h3 {font-size:1.5rem}
-.release h3 span {font-size:.94rem;color:#9af0dd;font-weight:600;margin-left:.4rem;letter-spacing:.02em}
-.setup .release .release-meta {max-width:100%;font-size:.88rem;margin:.55rem 0 0;color:#bed6ec}
+.release h3,.android h3 {font-size:1.5rem}
+.release h3 span,.android h3 span {font-size:.94rem;color:#9af0dd;font-weight:600;margin-left:.4rem;letter-spacing:.02em}
+.setup .release .release-meta,.setup .android .release-meta {max-width:100%;font-size:.88rem;margin:.55rem 0 0;color:#bed6ec}
 .release .steps {margin:1.6rem 0;font-size:.97rem}
 .release .steps li {padding-left:2.25rem}
 .release-help {margin-top:auto;font-size:.93rem;font-weight:600}
@@ -118,6 +118,16 @@ kbd {font:600 .75rem/1.1 "Segoe UI",sans-serif;display:inline-block;margin-left:
 .setup p:not(.eyebrow) {max-width:42ch;margin:1rem 0 1.8rem;color:#d0e0f1}
 .setup .primary {background:white;color:var(--ink)}
 .setup .primary:hover {background:#d5e9ff}
+.android {display:grid;grid-template-columns:minmax(0,1.45fr) minmax(210px,1fr);gap:1.5rem;align-items:center;padding:clamp(1.3rem,3vw,2.1rem);border:1px solid #3d6d80;border-radius:16px;background:radial-gradient(ellipse at 88% 65%,#145665,transparent 62%),#153450}
+.android h3 {display:flex;align-items:baseline;gap:.35rem;flex-wrap:wrap}
+.setup .android p {max-width:56ch;margin:1.15rem 0}
+.android .practice-note {padding-left:1rem;border-left:3px solid #76e4ca;font-size:.96rem}
+.android strong,.android b {color:white}
+.android-actions {display:flex;align-items:center;flex-wrap:wrap;gap:1rem 1.5rem;margin-top:1.6rem}
+.android-actions .release-help {margin:0}
+#android-status {font-size:.89rem;margin:1rem 0 0;color:#bed6ec}
+.screen-preview {justify-self:center;display:block;width:min(100%,209px);border-radius:25px;border:6px solid #081b2e;box-shadow:0 0 0 1px #809bac,0 16px 30px #061a2a66;overflow:hidden;cursor:zoom-in}
+.screen-preview img {display:block;width:100%;height:auto}
 .steps {color:#d0e0f1}
 .steps li+li {border-top:1px solid #32516c;margin-top:1.25rem;padding-top:1.25rem}
 .steps strong,.steps b,.steps a {color:white}
@@ -153,6 +163,8 @@ footer {border-top:1px solid var(--line)}
   kbd {display:inline-block}
 }
 @media (max-width:600px) {
+  .android {grid-template-columns:minmax(0,1fr);gap:2rem}
+  .screen-preview {margin-bottom:.6rem}
   .mast {min-height:72px;gap:.6rem}
   .brand {font-size:1.08rem;gap:.45rem}
   .brand img {height:36px;width:36px}
@@ -190,13 +202,17 @@ footer {border-top:1px solid var(--line)}
 .pitch .primary{padding-inline:1rem}
 .pitch .fileinfo+.fileinfo{margin-top:.42rem}
 
-.pitch .extension-link {font-size:.92rem}
-.pitch .extension-link a:first-child {color:var(--blue);font-weight:650}
+.pitch .editions {display:flex;align-items:center;flex-wrap:wrap;gap:.3rem 1.25rem;font-size:.92rem;margin-top:.85rem}
+.editions a {display:inline-flex;align-items:center;gap:.32rem;min-height:34px}
+.editions a:not(:last-child) {color:var(--blue);font-weight:650}
+@media (max-width:460px) {
+  .pitch .editions {justify-content:center;column-gap:1rem}
+}
 .release .steps li+li::before {top:1.25rem}
 
 @supports (grid-template-rows:subgrid) {
   @media (min-width:881px) {
     .release {display:grid;grid-row:span 6;grid-template-rows:subgrid;row-gap:0;justify-items:start;align-items:start}
-    .release-help {align-self:end}
+    .release .release-help {align-self:end}
   }
 }

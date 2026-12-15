@@ -2,7 +2,7 @@
 
 # Screen your first references
 
-[Try three fictional abstracts online](https://nanoscreen.focuswelllab.com/#practice) or use the Windows app to practice importing, deduplicating and screening the full sample.
+[Try three fictional abstracts online](https://nanoscreen.focuswelllab.com/#practice) or [install the offline web app](PWA.md). For the full practice exercise, use Windows or the Android preview.
 
 ## Open NanoScreen on Windows
 
@@ -12,6 +12,14 @@
 4. Chrome or your default browser opens a local page. No extension is required. Keep the console window open while working. Use **Quit** in NanoScreen when finished.
 
 > If you receive a security warning, verify the source of the download and follow your organization's software policy. Do not disable your security tools.
+
+## Try NanoScreen Preview 1.1 on Android
+
+**Use fictional data only.** The APK is test-signed. Testing on an Android device is still pending.
+
+1. On a 64-bit ARM64 or x86_64 device running Android 8.0 or later, update Android System WebView.
+2. [Check APK availability](https://nanoscreen.focuswelllab.com/#android). When the preview is available, [verify its SHA-256 checksum](../SUPPORT.md#verify-your-download) and follow the [Android installation guide](Android.md).
+3. In an empty workspace, tap **Continue as guest → Try 13 sample references → Create practice review**. Compare the duplicate candidates at 90% and 100%, then screen a few titles.
 
 ## Install the Chrome extension
 
@@ -23,7 +31,7 @@ For an existing installation, [back up your work and update in place](Privacy-an
 
 ## Exchange work by file
 
-Windows, the Chrome extension and the [offline web app](PWA.md) store separate copies. Nothing synchronizes automatically. Keep one original project.
+Windows, Android, Chrome and the [offline web app](PWA.md) keep separate workspaces. Exchange files manually and keep one original project. Use ZIP or JSON for the web app and Chrome.
 
 **For a Chrome reviewer working on a Windows project**
 
@@ -32,9 +40,12 @@ Windows, the Chrome extension and the [offline web app](PWA.md) store separate c
 3. After screening, select **Open & share → Return decisions JSON** and send the small file to the manager.
 4. In Windows, choose **Open & share → Open or merge**. Select the return, then **Inspect project → Preview merge**. Check the reviewer and changes before choosing **Back up & merge**.
 
-**For teams using Windows 5 on both ends**
+**For signed team files on Windows 5.0.1 and Android Preview 1.1**
 
-Sign in with personal accounts and open **Team collaboration**. Reviewers share their ID from **My profile & contacts**. The coordinator adds them in **Review team** and creates signed assignments in **Assignments**. Reviewers use **Open files**, work under **Shared with me** and choose **Send my decisions**. The coordinator reviews returns in **Open files**. Signed assignments, decision files and receipts require Windows 5.
+1. Sign in locally on each device and open **Team collaboration**. For Android practice, use fictional records and test profiles. The reviewer shares their ID from **My profile & contacts**.
+2. The coordinator verifies the ID, adds it in **Review team** and exports a signed assignment from **Assignments**.
+3. The reviewer imports the assignment in **Open files**, screens under **Shared with me** and chooses **Send my decisions → Prepare file → Save file**.
+4. The coordinator opens the original project, inspects and imports the return in **Open files**, then issues a receipt from **Assignments**. The reviewer opens the receipt in **Open files** and checks the accepted decisions.
 
 ## Practice with a global vitamin D review
 
@@ -87,11 +98,13 @@ Made a mistake? Choose **Undo last decision** or inspect the record's **History*
 
 ## Check a bibliography in Citation Explorer
 
-Open a study in the reference library and choose **Check references**. Paste the numbered bibliography to work locally. An optional online lookup sends a DOI to the lookup service, so use a real publication for that option.
+Open a study in the reference library and choose **Check references**. Paste a numbered bibliography to work locally. The optional Crossref lookup sends the DOI after you confirm.
 
 Review the matches against your existing library. A similar title may belong to a different paper. In this window, **I** selects a reference for import, **E** skips it and **M** defers it. Check your selections and confirm the addition. Only the records you choose enter the project. Discard the draft if you decide to keep none.
 
 ## Start a real review
+
+Use the Windows edition for the workflow below. Keep Android Preview 1.1 for fictional exercises.
 
 - **Keep each search traceable.** Import each database export separately. Give each batch a recognizable name such as *PubMed June update*. Check the labels and totals under **Import sources**.
 - **Set up reviewers.** Use separate local accounts for individual identities. Under **Review team**, assign records and run a short calibration exercise. Use **Reviewer conflicts** to resolve disagreements.

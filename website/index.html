@@ -4,14 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>NanoScreen | Offline systematic review screening</title>
-  <meta name="description" content="Download NanoScreen for Windows or Chrome, or open the offline web app. Screen studies, exchange reviewer decisions by file and prepare a PRISMA flow diagram.">
+  <meta name="description" content="Screen studies offline with NanoScreen for Windows, Chrome or the web. Explore the Android preview and practice exchanging reviewer decisions by file.">
   <meta name="theme-color" content="#102c48">
-  <meta property="og:title" content="NanoScreen for Windows, Chrome and the web">
+  <meta property="og:title" content="NanoScreen for Windows, Android, Chrome and the web">
   <meta property="og:description" content="From imported references to a PRISMA diagram, keep your systematic review on your device.">
   <meta property="og:type" content="website">
   <link rel="icon" href="./images/nanoscreen.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css?v=desktop501b">
+  <link rel="stylesheet" href="./styles.css?v=android11">
   <script defer src="./practice.js?v=vitamin-d"></script>
+  <script defer src="./android.js?v=1.1"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -36,7 +37,11 @@
           <a class="primary webapp" href="./app/">Open web app <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3h9v9"/></svg></a>
         </div>
         <p class="fileinfo">Windows 5.0.1 &nbsp;·&nbsp; x64 &nbsp;·&nbsp; ZIP, 15.2 MB &nbsp;·&nbsp; <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/SUPPORT.md#verify-your-download">Verify download</a></p>
-        <p class="fileinfo extension-link"><a href="./downloads/NanoScreen_Chrome_3_2_3.zip" download>Chrome extension 3.2.3 <span aria-hidden="true">↓</span></a> &nbsp;·&nbsp; <a href="#setup">Installation guide</a></p>
+        <div class="fileinfo editions">
+          <a href="#android"><svg aria-hidden="true" width="16" height="19" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><rect x="2.5" y="1" width="11" height="18" rx="2.4"/><path d="M7 16h2"/></svg>Android Preview 1.1</a>
+          <a href="./downloads/NanoScreen_Chrome_3_2_3.zip" download>Chrome extension 3.2.3 <span aria-hidden="true">↓</span></a>
+          <a href="#setup">Installation guide</a>
+        </div>
       </section>
       <section class="demo" id="practice" tabindex="-1" aria-labelledby="demo-title">
         <div class="demo-top">
@@ -77,7 +82,7 @@
         <li><h3>Bring your searches together</h3>
           <p>Import RIS, PubMed NBIB, BibTeX, CSV or Excel files, or connect to local Zotero on Windows. Label each search and compare DOI, PMID and title matches.</p></li>
         <li><h3>Follow a paper’s references</h3>
-          <p>Paste a bibliography into Citation Explorer or use the optional online DOI lookup on Windows. Check for existing records and add only the references you select.</p></li>
+          <p>Paste a bibliography into Citation Explorer or use the optional online DOI lookup on Windows or Android. Check for existing records and add only the references you select.</p></li>
         <li><h3>Screen with your team</h3>
           <p>Assign records in Windows, send blinded assignments and collect small decision files. Compare reviewers and resolve conflicts at both screening stages.</p></li>
         <li><h3>Report your selection</h3>
@@ -128,7 +133,7 @@
       <div class="release-heading">
         <p class="eyebrow">Downloads</p>
         <h2 id="setup-title">Choose your edition</h2>
-        <p>Each edition keeps its own workspace. Move reviews and return decisions through <b>Open &amp; share</b>. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Quick-start.md#exchange-work-by-file">See how to exchange files</a>.</p>
+        <p>Each edition keeps its own workspace. Move reviews and return decisions by file. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Quick-start.md#exchange-work-by-file">See how to exchange files</a>.</p>
       </div>
       <section class="release" aria-labelledby="win-title">
         <h3 id="win-title">Windows <span>5.0.1</span></h3>
@@ -152,6 +157,22 @@
         </ol>
         <a class="release-help" href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Privacy-and-updates.md#update-the-chrome-extension">Update an existing extension in place <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3h9v9"/></svg></a>
       </section>
+      <section class="android" id="android" aria-labelledby="android-title">
+        <div>
+          <h3 id="android-title">Android <span>Preview 1.1</span></h3>
+          <p class="release-meta">Android 8.0+ · ARM64 or x86_64 · APK, 39.9 MB</p>
+          <p>Screen abstracts and full texts offline on your phone, then send a decision file to your coordinator on Windows.</p>
+          <p class="practice-note"><strong>For practice only.</strong> Use fictional records with this test-signed preview. Start as a guest and choose <b>Try 13 sample references</b>.</p>
+          <div class="android-actions">
+            <a id="android-action" class="primary" href="https://github.com/mgassime/NanoScreen-Desktop/releases">View GitHub releases ↗</a>
+            <a class="release-help" href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Android.md">Android setup guide</a>
+          </div>
+          <p id="android-status" role="status"><span>Check GitHub Releases for the Android 1.1 APK.</span> <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/SUPPORT.md#verify-your-download">Verify the checksum</a> before installing.</p>
+        </div>
+        <a class="screen-preview" href="./images/android-screening.png" aria-label="Enlarge the Android screening example">
+          <img src="./images/android-screening.png" width="420" height="896" loading="lazy" alt="Android screening view showing the fictional vitamin D trial with Include, Exclude and Maybe buttons">
+        </a>
+      </section>
       <div class="release-web">
         <div><h3>Offline web app</h3><p>Choose <b>Install</b> in the app and wait for <b>Offline ready</b> before disconnecting.</p></div>
         <a class="primary" href="./app/">Open web app <svg aria-hidden="true" width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 13L13 3M4 3h9v9"/></svg></a>
@@ -164,13 +185,16 @@
     <div>
       <details id="web-app" open><summary>Can I install NanoScreen without the Windows ZIP?</summary>
         <p><a href="./app/">Open the offline web app</a> and choose <b>Install</b>. After the first online load, you can import files, screen studies, check citations and export reports offline. The app runs in your browser or in its own installed window. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/PWA.md">Read the installation and transfer guide</a>.</p></details>
+      <details><summary>How is the Android preview different from the web app?</summary>
+        <p>The <a href="#android">Android preview</a> installs from an APK and supports signed assignments, decision files and receipts with Windows 5.0.1. Use fictional records while testing it. The <a href="./app/">web app</a> runs in your browser and exchanges ZIP or JSON files. The two apps keep separate workspaces, even on the same phone.</p></details>
       <details><summary>Does the Chrome extension connect to Windows?</summary>
-        <p>No. Each app runs independently. To share a project, export a complete ZIP or lightweight JSON. For a blinded review, enter the reviewer’s exact Chrome account label on Windows and send a <b>Blinded reviewer</b> JSON. The reviewer can use <b>Return decisions JSON</b> to send just their work back. Signed assignments and receipts require Windows 5 at both ends. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Quick-start.md#exchange-work-by-file">File sharing guide</a>.</p></details>
+        <p>No. Each app runs independently. To share a project, export a complete ZIP or lightweight JSON. For a blinded review, enter the reviewer’s exact Chrome account label on Windows and send a <b>Blinded reviewer</b> JSON. The reviewer can use <b>Return decisions JSON</b> to send just their work back. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Quick-start.md#exchange-work-by-file">File sharing guide</a>.</p></details>
       <details><summary>Can I move a review between Windows and the web app?</summary>
         <p>Export a complete project ZIP and import it on the other device. Use a reviewer decision file to return votes to the original project. Keep backups and use one main project. Changes do not sync automatically.</p></details>
       <details><summary>Why does the Windows app open a browser?</summary>
         <p>The browser displays a local service running on your PC. Routine screening works offline. The Windows package includes Python, and you can screen without a browser extension. Use <b>Quit</b> in NanoScreen when you finish.</p></details>
       <details><summary>Where are my projects stored?</summary>
+        <p>Android keeps projects and attachments in private app storage. <a href="https://github.com/mgassime/NanoScreen-Desktop/blob/main/docs/Privacy-and-updates.md#android-preview-11">Save a backup</a> outside the app before uninstalling it or clearing its data.</p>
         <p>The offline web app stores projects in the current browser profile. Use the same website address each time. Clearing site data or losing the device can remove projects. Export ZIP backups regularly.</p>
         <p>The Windows app creates a <code>data</code> folder beside the executable. Protect this folder and any exported projects with appropriate Windows permissions. Online lookups and optional sharing can send information beyond your PC. The demo on this page uses fictional records and accepts no uploads.</p></details>
       <details><summary>How do I update safely?</summary>

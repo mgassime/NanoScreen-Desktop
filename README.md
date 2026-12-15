@@ -4,7 +4,7 @@
 
 <h1 align="center">NanoScreen Desktop</h1>
 
-<p align="center"><strong>Offline systematic review screening for Windows, Chrome and the web</strong><br>
+<p align="center"><strong>Offline systematic review screening for Windows, Android, Chrome and the web</strong><br>
   A local workspace for researchers and review teams from <a href="https://focuswelllab.com/">Focuswell Lab</a>
 </p>
 
@@ -13,6 +13,7 @@
 </p>
 
 <p align="center">
+  <a href="https://nanoscreen.focuswelllab.com/#android">Android Preview 1.1</a> &nbsp; · &nbsp;
   <a href="https://nanoscreen.focuswelllab.com/#practice">Try screening</a> &nbsp; · &nbsp;
   <a href="docs/Quick-start.md">Quick start</a> &nbsp; · &nbsp;
   <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">Practice CSV</a> &nbsp; · &nbsp;
@@ -24,16 +25,18 @@
 | Edition | Get NanoScreen | First steps |
 | --- | --- | --- |
 | Windows 5.0.1 · x64 | [Download the portable EXE in a ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip) · 15.2 MB | Choose **Extract All**. Open **NanoScreen.exe** with the `_internal` folder beside it. Python is included. |
+| Android Preview 1.1 | [Check APK availability](https://nanoscreen.focuswelllab.com/#android) · 39.9 MB | Android 8.0+ on ARM64 or x86_64. [Install and try the sample](docs/Android.md). This test-signed preview is for fictional data only. |
 | Chrome extension 3.2.3 | [Download the extension ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/NanoScreen_Chrome_3_2_3.zip) · 209 KB | Extract to a permanent folder and [load the unpacked extension](docs/Quick-start.md#install-the-chrome-extension). For an existing copy, [update in place](docs/Privacy-and-updates.md#update-the-chrome-extension). |
 | Offline web app | [Open in your browser](https://nanoscreen.focuswelllab.com/app/) | Select **Install** if available. Wait for **Offline ready** before disconnecting. [Read the web app guide](docs/PWA.md). |
 
 [Release notes](docs/Release-5.0.1.md) · [Verify the downloads](SUPPORT.md#verify-your-download) · [Back up and update](docs/Privacy-and-updates.md) · [Share projects and decisions](docs/Quick-start.md#exchange-work-by-file)
 
-## What changed
+## Working across devices
 
-The Windows application and Chrome extension run independently. Each edition keeps its own local profiles and projects. There is no pairing step or automatic synchronization. The Windows application can open in Chrome without an extension.
+Each edition keeps its own local workspace. Exchange files manually and keep one original project. The Windows application can open in Chrome without an extension.
 
 - **Windows teams** can assign records by reviewer ID, exchange signed files offline, review returned votes and issue receipts. Sign in to **Team collaboration** on Windows 5 for this workflow.
+- **Android reviewers** can practice both screening stages offline and [exchange signed assignments, decisions and receipts with Windows 5.0.1](docs/Android.md#move-practice-work-between-devices). The Android file picker accepts up to 25 MiB per file.
 - **Chrome users** can capture citations, check for duplicates and save selected articles locally or as CSV.
 - **Across editions**, move a complete project ZIP or a lightweight JSON. For independent screening, send a blinded reviewer JSON and merge the small decision return into the original project. Keep the original project ID.
 
@@ -70,6 +73,13 @@ The review asks whether vitamin D affects cardiometabolic outcomes in adults. Ra
 | <kbd>I</kbd> | <kbd>E</kbd> | <kbd>M</kbd> | <kbd>B</kbd> | <kbd>F</kbd> | <kbd>←</kbd> <kbd>→</kbd> |
 
 ## Common questions
+
+<details>
+<summary><strong>Which edition can I use on an Android phone?</strong></summary>
+
+The [Android preview](docs/Android.md) includes a 13-record practice review and signed team assignments. The [offline web app](docs/PWA.md) runs in a browser and uses ZIP or JSON files. Each keeps a separate workspace. Export a backup before clearing data or removing either app.
+
+</details>
 
 <details>
 <summary><strong>Why does the Windows application open a browser?</strong></summary>

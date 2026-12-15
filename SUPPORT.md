@@ -8,7 +8,12 @@
 | A missing file or runtime error | Extract the whole ZIP again into a fresh folder. Keep **NanoScreen.exe** and **_internal** together. Check whether your organization's security software has restricted the app. |
 | The browser cannot connect | Launch **NanoScreen.exe** and leave the console open. Use the window it opens. An old bookmarked local address may have expired. |
 | Chrome asks for a folder | [Extract the complete extension ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/NanoScreen_Chrome_3_2_3.zip). In **Load unpacked**, choose the folder containing `manifest.json`. For updates use [the existing extension path](docs/Privacy-and-updates.md#update-the-chrome-extension). |
-| I cannot find the Windows connection in Chrome | Both editions run independently. Use [file exchange](docs/Quick-start.md#exchange-work-by-file). Use Windows 5 for signed assignments and receipts. |
+| The Android APK will not install | Check for Android 8.0 or later and a 64-bit ARM64 or x86_64 system. [Verify the download](#verify-your-download) and follow the [Android guide](docs/Android.md). Respect device security policies. |
+| Android opens an empty workspace | Preview 1.1 has separate storage from Preview 1.0 and the web app. Keep the original installation and [transfer a practice backup](docs/Privacy-and-updates.md#android-preview-11). |
+| Android stays on the opening screen | Update Android System WebView and reopen the preview. Save backups before clearing app data or reinstalling. |
+| Android rejects a large file | The picker accepts up to 25 MiB per file. Try a lightweight project without PDFs or split the references into smaller batches. |
+| I cannot find the Windows connection in Chrome | The editions run independently. Use [manual file exchange](docs/Quick-start.md#exchange-work-by-file). Chrome and the web app use project ZIPs and JSON files. |
+| Where do I open a signed assignment or receipt? | Use **Team collaboration → Open files** in Windows 5.0.1 or Android Preview 1.1. Use fictional records only on Android. Check the intended reviewer ID and open updates in order. |
 | A reviewer assignment opens read-only in Chrome | Sign in with the exact reviewer label on the assignment. Ask the manager to verify the label before reissuing it. |
 | A project appears missing | Check your local profile and the installation folder you used. Leave the old files in place and follow the [backup and update guide](docs/Privacy-and-updates.md). |
 | No records appear at full text | Check title and abstract decisions, any conflict resolutions, the current reviewer and the queue filter. |
@@ -16,7 +21,17 @@
 
 ## Verify your download
 
-Use the matching SHA-256 checksum below to verify your ZIP before extraction. You can also [download both checksums](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/SHA256SUMS.txt).
+Verify the SHA-256 checksum before extracting a ZIP or installing the APK. Download the [Windows and Chrome checksums](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/SHA256SUMS.txt) or the [Android checksum](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Preview.apk.sha256).
+
+### [Android Preview 1.1](https://nanoscreen.focuswelllab.com/#android)
+
+**NanoScreen-Preview.apk** · 39,940,482 bytes
+
+```text
+ac2058740fcdec476df3646c250ded69948743d1ff530f303a85b4224dc888b4
+```
+
+**Fictional data only.** This APK is test-signed. Testing on an Android device is pending. A matching checksum confirms the downloaded bytes match this preview.
 
 ### [Windows 5.0.1 x64](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip)
 
@@ -34,17 +49,20 @@ Use the matching SHA-256 checksum below to verify your ZIP before extraction. Yo
 e7b75d1b0d55c7f66695e784fc04bb86ca8e244eaa235da8e920185fc978330c
 ```
 
-Open PowerShell in your download folder. Run the command for your edition.
+### Check the file
+
+On Android, use a trusted local SHA-256 utility or copy the APK to your computer. On Windows, open PowerShell in the download folder and run the command for your edition. Substitute the saved filename if it differs.
 
 ```powershell
+Get-FileHash -LiteralPath ".\NanoScreen-Preview.apk" -Algorithm SHA256
 Get-FileHash -LiteralPath ".\NanoScreen-Windows.zip" -Algorithm SHA256
 Get-FileHash -LiteralPath ".\NanoScreen_Chrome_3_2_3.zip" -Algorithm SHA256
 ```
 
-Compare all 64 characters in **Hash** with the value for your edition, ignoring capitalization. If the values differ, check the version and download the ZIP again before opening it.
+Compare all 64 characters in **Hash** with the value for your edition, ignoring capitalization. If they differ, leave the file unopened. Check the version and download a fresh copy.
 
 ## Ask for help
 
 [Search existing issues](https://github.com/mgassime/NanoScreen-Desktop/issues) or [open a new issue](https://github.com/mgassime/NanoScreen-Desktop/issues/new/choose). Include your NanoScreen edition and version, operating system, what you did and what happened. If possible, reproduce the problem with the [fictional vitamin D records](examples/NanoScreen-Practice.csv).
 
-**GitHub issues are public.** Remove names, email addresses, private paths, credentials, local session URLs and unpublished material. Never upload your project folder, database, backup or PDFs to an issue.
+**GitHub issues are public.** Remove names, reviewer IDs, email addresses, private paths, credentials, local session URLs and unpublished material. Never upload project folders, signed team files, databases, backups or PDFs to an issue.

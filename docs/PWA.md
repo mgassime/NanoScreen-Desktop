@@ -15,7 +15,7 @@ Use the same address every time. The custom domain and the pages.dev address hav
 
 ## Move a project
 
-Use standard project ZIPs and JSON files with the web app. Signed Windows 5 team files (`.nsassign`, `.nsvotes` and `.nsreceipt`) open in **Team collaboration** on Windows. See [how to share work by file](Quick-start.md#exchange-work-by-file) for the Chrome extension.
+Use standard project ZIPs and JSON files with the web app. To open signed team files (`.nsassign`, `.nsvotes` and `.nsreceipt`), use **Team collaboration** on Windows 5.0.1 or practice with fictional data in [Android Preview 1.1](Android.md). The Android app and the web app have separate workspaces even on the same phone. See [how to share work by file](Quick-start.md#exchange-work-by-file).
 
 | Direction | Steps |
 | --- | --- |
