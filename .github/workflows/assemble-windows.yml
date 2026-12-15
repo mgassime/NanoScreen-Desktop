@@ -1,0 +1,38 @@
+name: Verify and assemble the Windows 5.0.1 archive
+on:
+  push:
+    branches: [package-windows-5-0-1]
+    paths: [.github/workflows/assemble-windows.yml]
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    if: github.repository == 'mgassime/NanoScreen-Desktop'
+    permissions:
+      contents: write
+    timeout-minutes: 4
+    steps:
+      - name: Reassemble the compiled ZIP and verify the original hashes
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          out=NanoScreen-Windows.zip
+          for sha in 5ac6f432876e3622183d1b28b006390550c21aeb 4c06cb96f23ca0637216837a8d8c77f645ff9a37; do
+            gh api "repos/$GITHUB_REPOSITORY/git/blobs/$sha" --jq .content | base64 --decode >> "$out"
+          done
+          echo '4132bda09923fe12d62cd22b31cde1076fc42f164a8a6567c3022998343975f1  NanoScreen-Windows.zip' | sha256sum --check
+          test "$(git hash-object "$out")" = 5dc05e50af3f73a256751ab7ea60631f96a28f93
+          unzip -tq "$out"
+          unzip -Z1 "$out" > entries.txt
+          grep -Fxq 'NanoScreen/NanoScreen.exe' entries.txt
+          if grep -Eiq '\.(bat|ipynb|py|pyw|sqlite3|nsprofile|nsassign|nsteam|db)$' entries.txt; then
+            echo 'Unexpected file in release'
+            exit 1
+          fi
+          base64 -w0 "$out" > archive.b64
+          jq -n --rawfile content archive.b64 '{encoding:"base64", content:$content}' > upload.json
+          actual=$(gh api "repos/$GITHUB_REPOSITORY/git/blobs" --method POST --input upload.json --jq .sha)
+          test "$actual" = 5dc05e50af3f73a256751ab7ea60631f96a28f93
+          echo "Verified compiled Windows ZIP $actual"
