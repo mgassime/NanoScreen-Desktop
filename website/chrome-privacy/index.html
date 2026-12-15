@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NanoScreen Chrome extension privacy policy | Focuswell Lab</title>
+  <meta name="description" content="How NanoScreen for Chrome handles citations, local review projects, reviewer profiles, file sharing and optional DOI lookups.">
+  <link rel="icon" href="../images/nanoscreen.png">
+  <style>
+    *{box-sizing:border-box}
+    body{margin:0;font:1.05rem/1.65 "Segoe UI",system-ui,sans-serif;color:#28445d;background:white}
+    header,footer{background:#f3f8fe}
+    .wrap{width:min(46rem,89%);margin:auto}
+    header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding:20px 0}
+    .brand{display:flex;align-items:center;gap:10px;font-size:1.3rem;font-weight:750;text-decoration:none;color:#102b47}
+    .brand img{border-radius:9px}
+    a{color:#124cb0;text-underline-offset:3px;overflow-wrap:anywhere}
+    a:focus-visible{outline:3px solid #127d80;outline-offset:4px}
+    h1,h2{line-height:1.18;letter-spacing:-.028em;color:#102b47}
+    h1{font-size:clamp(2.1rem,5vw,3.25rem);margin:8px 0 14px}
+    h2{margin:36px 0 10px;font-size:1.46rem}
+    p{margin:0 0 13px}
+    main.wrap{padding:46px 0}
+    .eyebrow{font-size:.81rem;font-weight:700;letter-spacing:.105em;color:#1854b6;text-transform:uppercase}
+    .meta,footer{font-size:.94rem;color:#4b647c}
+    .intro{margin:28px 0;padding:18px 22px;border-left:4px solid #1854c6;background:#f3f8fe;color:#102b47}
+    footer .wrap{padding:24px 0}
+    li{margin-bottom:.7em}
+    ul{padding-left:1.3em}
+    code{font-size:.95em;color:#102b47}
+  </style>
+</head>
+<body>
+  <header><div class="wrap">
+    <a class="brand" href="../"><img src="../images/nanoscreen.png" width="38" height="38" alt="">NanoScreen</a>
+    <a href="../">Back to home</a>
+  </div></header>
+  <main class="wrap">
+    <p class="eyebrow">Chrome extension</p>
+    <h1>Privacy policy</h1>
+    <p class="meta">Focuswell Lab · NanoScreen 3.2.3 · Updated December 16, 2026</p>
+    <p class="intro">NanoScreen helps you select studies for evidence reviews. You can screen studies offline. Your review workspace stays in your Chrome profile. The extension does not send your library, credentials or screening decisions to Focuswell Lab.</p>
+
+    <h2>What stays on your device</h2>
+    <p>NanoScreen stores projects in your browser profile. These can contain references, abstracts, article links, imported files, PDFs, annotations, exclusion reasons and screening decisions. The project history records review actions, reviewer identifiers and timestamps so your team can compare decisions and follow changes.</p>
+    <p>If you create a local profile, NanoScreen stores your display name, username, settings and salted hashes of your password and optional PIN. These profiles organize access within the extension. They do not encrypt the underlying data. Anyone using guest mode in the same Chrome profile can open guest projects. Protect your device and use separate Chrome profiles on a shared computer.</p>
+
+    <h2>When you capture references</h2>
+    <ul>
+      <li>When you open the extension, <code>activeTab</code> gives NanoScreen temporary access to the selected tab. The popup checks the page address to decide whether to offer capture. NanoScreen does not monitor your browsing or scan your browser history.</li>
+      <li>Only when you choose <strong>Capture references</strong> does NanoScreen use <code>scripting</code> to run its bundled citation reader on that tab. It can read titles, authors, journals, publication dates, DOI or PubMed identifiers, snippets, abstracts and links from the page.</li>
+      <li>NanoScreen uses <code>storage</code> to keep the source site, capture preview and workspace tab identifier in the extension session. You can review the results, add selected records to a project or save a CSV. Check links and excerpts for sensitive information before saving or sharing.</li>
+    </ul>
+    <p>If you choose <strong>Find earlier lists</strong>, NanoScreen checks its own local extension storage for older reference lists and offers a CSV for you to inspect.</p>
+
+    <h2>File exchange and optional online actions</h2>
+    <p>You decide where to save exported files and whom to share them with. A complete project can include original files, PDFs, reviewer names, notes and decision history. Review the contents and recipient before sharing. Imported files can create a local copy or merge data into a review. There is no automatic connection to the Windows edition.</p>
+    <p>If you request and confirm a DOI lookup, NanoScreen sends that DOI to <a href="https://www.crossref.org/privacy/">Crossref</a> over HTTPS to retrieve citation details. Crossref receives normal connection information, such as your IP address. When you open an external link, the destination site handles the request under its own privacy policy.</p>
+
+    <h2>How to remove data</h2>
+    <p>Clear an unsaved preview in <strong>Capture references</strong> or exit Chrome to end the session. Saved projects stay in the browser profile until deleted or the extension data is removed. Archiving only hides a project. Back up any projects you want to keep before uninstalling NanoScreen. Uninstalling removes the local extension workspace. Delete exported files, backups and copies held by other apps separately.</p>
+
+    <h2>Limited Use</h2>
+    <p>NanoScreen’s use and transfer of information received from Chrome APIs comply with the Chrome Web Store User Data Policy, including its <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Limited Use requirements</a>. NanoScreen uses the information to provide its review features. The extension has no analytics, advertising or background tracking. Focuswell Lab does not sell this data or use it for credit decisions or unrelated purposes.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or help managing local data, contact Focuswell Lab at <a href="mailto:support@focuswelllab.com">support@focuswelllab.com</a>. Please leave confidential review data out of support requests.</p>
+  </main>
+  <footer><div class="wrap"><a href="../">NanoScreen</a> by Focuswell Lab</div></footer>
+</body>
+</html>
