@@ -23,7 +23,7 @@ jobs:
           root="$repo/releases/assets"
           commit=64589700cf108a41f0cd9454a08701a64fb75359
           for file in NanoScreen-Windows.zip NanoScreen_Chrome_3_2_3.zip SHA256SUMS.txt; do
-            gh api "$repo/contents/website/downloads/$file?ref=$commit" -H 'Accept: application/vnd.github.raw+json' > "$file"
+            curl --retry 3 -fsSL "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$commit/website/downloads/$file" -o "$file"
           done
           echo 'bbf0928e6f8dd60d14417db068381efdb4acf4b6904288b3216ef94a80461af5  SHA256SUMS.txt' | sha256sum --check
           sha256sum --check SHA256SUMS.txt
@@ -42,7 +42,7 @@ jobs:
             fi
             test -n "$fresh"
             test "$(gh api "$root/$fresh" --jq .digest)" = "sha256:$digest"
-            gh api "$root/$fresh" -H 'Accept: application/octet-stream' > "verify-$file"
+            gh release download "$tag" -R "$GITHUB_REPOSITORY" -p "$next" -O "verify-$file"
             echo "$digest  verify-$file" | sha256sum --check
             gh api -X PATCH "$root/$old" -f name="previous-$old-$file" --silent
             if ! gh api -X PATCH "$root/$fresh" -f name="$file" --silent; then
