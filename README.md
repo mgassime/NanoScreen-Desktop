@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nanoscreen.focuswelllab.com/#android">Android Preview 1.1</a> &nbsp; · &nbsp;
+  <a href="https://nanoscreen.focuswelllab.com/#android">Android Preview 1.1.1</a> &nbsp; · &nbsp;
   <a href="https://nanoscreen.focuswelllab.com/#practice">Try screening</a> &nbsp; · &nbsp;
   <a href="docs/Quick-start.md">Quick start</a> &nbsp; · &nbsp;
   <a href="https://github.com/mgassime/NanoScreen-Desktop/raw/main/examples/NanoScreen-Practice.csv">Practice CSV</a> &nbsp; · &nbsp;
@@ -25,8 +25,8 @@
 | Edition | Get NanoScreen | First steps |
 | --- | --- | --- |
 | Windows 5.0.1 · x64 | [Download the portable EXE in a ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/assets/NanoScreen-Windows.zip) · 15.2 MB | Choose **Extract All**. Open **NanoScreen.exe** with the `_internal` folder beside it. Python is included. |
-| Android Preview 1.1 | [Check APK availability](https://nanoscreen.focuswelllab.com/#android) · 39.9 MB | Android 8.0+ on ARM64 or x86_64. [Install and try the sample](docs/Android.md). This test-signed preview is for fictional data only. |
-| Chrome extension 3.2.3 | [Download the extension ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/NanoScreen_Chrome_3_2_3.zip) · 209 KB | Extract to a permanent folder and [load the unpacked extension](docs/Quick-start.md#install-the-chrome-extension). For an existing copy, [update in place](docs/Privacy-and-updates.md#update-the-chrome-extension). |
+| Android Preview 1.1.1 | [Check APK availability](https://nanoscreen.focuswelllab.com/#android) · 42.2 MB | Android 8.0+ on ARM64 or x86_64. [Install and try the sample](docs/Android.md). This test-signed preview is for fictional data only. |
+| Chrome extension 3.2.3 | [Download the extension ZIP](https://github.com/mgassime/NanoScreen-Desktop/raw/main/website/downloads/NanoScreen_Chrome_3_2_3.zip) · 196 KB | Extract to a permanent folder and [load the unpacked extension](docs/Quick-start.md#install-the-chrome-extension). For an existing copy, [update in place](docs/Privacy-and-updates.md#update-the-chrome-extension). |
 | Offline web app | [Open in your browser](https://nanoscreen.focuswelllab.com/app/) | Select **Install** if available. Wait for **Offline ready** before disconnecting. [Read the web app guide](docs/PWA.md). |
 
 [Release notes](docs/Release-5.0.1.md) · [Verify the downloads](SUPPORT.md#verify-your-download) · [Back up and update](docs/Privacy-and-updates.md) · [Share projects and decisions](docs/Quick-start.md#exchange-work-by-file)

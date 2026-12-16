@@ -2,11 +2,11 @@
 
 # Protect your work and update NanoScreen
 
-## Android Preview 1.1
+## Android Preview 1.1.1
 
 The [Android preview](https://nanoscreen.focuswelllab.com/#android) is test-signed and awaits device testing. **Use fictional data only.** Projects, local accounts and attachments stay in app-private storage. The optional Crossref lookup asks before sending a DOI. External links open in your browser.
 
-Preview 1.1 installs alongside Preview 1.0 and starts with an empty workspace. Clearing app data or uninstalling removes local projects and snapshots.
+Preview 1.1.1 uses the same app identity and signing certificate as the published 1.1 preview. Back up your projects and install the update over 1.1. Version 1.0 has a separate workspace. Clearing app data or uninstalling removes local projects and snapshots.
 
 1. Before changing installations, save **Open & share → Backups → Complete ZIP** outside the app. This includes original imports and PDFs. JSON and internal snapshots omit attachments.
 2. For signed exchanges with Windows 5.0.1, save **Team collaboration → Export & backup → Back up my profile** separately. Coordinators also need **Back up team**. Protect both encrypted backups and keep the passwords separately.

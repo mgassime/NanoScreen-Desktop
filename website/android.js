@@ -8,7 +8,7 @@
   const status = document.getElementById('android-status');
   const repository = 'mgassime/NanoScreen-Desktop';
   const downloads = 'https://github.com/' + repository + '/releases/download/';
-  const digest = 'sha256:ac2058740fcdec476df3646c250ded69948743d1ff530f303a85b4224dc888b4';
+  const digest = 'sha256:5ca3c1048a09a652c306277b69684d48f70e0d50229e00982b8e0821da6f88ca';
 
   async function checkPreview() {
     try {
@@ -26,7 +26,7 @@
       if (apk) {
         link.href = apk.browser_download_url;
         link.textContent = 'Download Android APK ↓';
-        status.querySelector('span').textContent = 'Android Preview 1.1 is available on GitHub.';
+        status.querySelector('span').textContent = 'Android Preview 1.1.1 is available on GitHub.';
       } else {
         link.href = './app/';
         link.textContent = 'Try the web app';

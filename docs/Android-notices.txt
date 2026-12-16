@@ -1,4 +1,4 @@
-NanoScreen Android Preview 1.1 | Third-party notices
+NanoScreen Android Preview 1.1.1 | Third-party notices
 ----------------------------------------------------
 
 The licenses below apply to the named components. Identical license texts

@@ -1,17 +1,19 @@
 [NanoScreen](../README.md) / Android
 
-# NanoScreen for Android · Preview 1.1
+# NanoScreen for Android · Preview 1.1.1
 
 Screen abstracts and full texts offline on a phone or tablet. You can practice with the built-in sample, import a project or return signed decisions to a coordinator on Windows 5.0.1.
 
 **Use fictional data only.** This test-signed build has passed build and workflow checks. Testing on a physical Android device or emulator is still pending.
+
+If you already have Preview 1.1, back up your projects and install 1.1.1 over the existing app. This update packages the review engine as compiled Python bytecode.
 
 ## Get the preview
 
 1. Check that your device runs **Android 8.0 or later** on a 64-bit ARM64 or x86_64 system. Use an up-to-date Android System WebView.
 2. Visit the [Android section on the NanoScreen website](https://nanoscreen.focuswelllab.com/#android). The APK button appears once the matching preview is published. You can also check the **Assets** list on [GitHub Releases](https://github.com/mgassime/NanoScreen-Desktop/releases). If the APK is unavailable, try the [offline web app](https://nanoscreen.focuswelllab.com/app/).
 3. [Check the file size and SHA-256](../SUPPORT.md#verify-your-download) before installing. Open the APK from Downloads and follow Android’s prompts. If your device permits installation from this source, grant access only for the installation and turn it off afterward. Follow your organization’s device policies.
-4. Open **NanoScreen Preview**. A fresh installation has its own workspace, separate from Android 1.0 and the browser app. [Back up before changing installations](Privacy-and-updates.md#android-preview-11).
+4. Open **NanoScreen Preview**. A fresh installation has its own workspace, separate from Android 1.0 and the browser app. [Back up before changing installations](Privacy-and-updates.md#android-preview-111).
 
 ## Screen your first abstract
 
@@ -39,4 +41,4 @@ Each edition keeps a separate copy. Changes move only when you exchange files. T
 
 Projects, attachments and local accounts stay in the app’s private storage. The optional online Crossref lookup asks before sending a DOI. Ordinary exported project files can be read by anyone who receives them. Save a complete ZIP outside the app before uninstalling or clearing its data. Signed team work also needs separate profile and team backups.
 
-[Backup instructions](Privacy-and-updates.md#android-preview-11) · [Troubleshooting](../SUPPORT.md) · [Third-party notices](Android-notices.txt)
+[Backup instructions](Privacy-and-updates.md#android-preview-111) · [Troubleshooting](../SUPPORT.md) · [Third-party notices](Android-notices.txt)

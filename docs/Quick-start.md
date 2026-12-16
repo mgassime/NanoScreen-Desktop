@@ -13,7 +13,7 @@
 
 > If you receive a security warning, verify the source of the download and follow your organization's software policy. Do not disable your security tools.
 
-## Try NanoScreen Preview 1.1 on Android
+## Try NanoScreen Preview 1.1.1 on Android
 
 **Use fictional data only.** The APK is test-signed. Testing on an Android device is still pending.
 
@@ -40,7 +40,7 @@ Windows, Android, Chrome and the [offline web app](PWA.md) keep separate workspa
 3. After screening, select **Open & share → Return decisions JSON** and send the small file to the manager.
 4. In Windows, choose **Open & share → Open or merge**. Select the return, then **Inspect project → Preview merge**. Check the reviewer and changes before choosing **Back up & merge**.
 
-**For signed team files on Windows 5.0.1 and Android Preview 1.1**
+**For signed team files on Windows 5.0.1 and Android Preview 1.1.1**
 
 1. Sign in locally on each device and open **Team collaboration**. For Android practice, use fictional records and test profiles. The reviewer shares their ID from **My profile & contacts**.
 2. The coordinator verifies the ID, adds it in **Review team** and exports a signed assignment from **Assignments**.
@@ -104,7 +104,7 @@ Review the matches against your existing library. A similar title may belong to 
 
 ## Start a real review
 
-Use the Windows edition for the workflow below. Keep Android Preview 1.1 for fictional exercises.
+Use the Windows edition for the workflow below. Keep Android Preview 1.1.1 for fictional exercises.
 
 - **Keep each search traceable.** Import each database export separately. Give each batch a recognizable name such as *PubMed June update*. Check the labels and totals under **Import sources**.
 - **Set up reviewers.** Use separate local accounts for individual identities. Under **Review team**, assign records and run a short calibration exercise. Use **Reviewer conflicts** to resolve disagreements.
