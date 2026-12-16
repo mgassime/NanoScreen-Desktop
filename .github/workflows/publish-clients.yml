@@ -1,0 +1,60 @@
+name: Update packaged NanoScreen downloads
+on:
+  push:
+    branches: [package-windows-5-0-1]
+    paths: [.github/workflows/publish-clients.yml]
+permissions:
+  contents: read
+jobs:
+  update:
+    if: github.repository == 'mgassime/NanoScreen-Desktop'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 8
+    steps:
+      - name: Verify replacement files and keep the established download names
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
+          root="$repo/releases/assets"
+          commit=64589700cf108a41f0cd9454a08701a64fb75359
+          for file in NanoScreen-Windows.zip NanoScreen_Chrome_3_2_3.zip SHA256SUMS.txt; do
+            gh api "$repo/contents/website/downloads/$file?ref=$commit" -H 'Accept: application/vnd.github.raw+json' > "$file"
+          done
+          echo 'bbf0928e6f8dd60d14417db068381efdb4acf4b6904288b3216ef94a80461af5  SHA256SUMS.txt' | sha256sum --check
+          sha256sum --check SHA256SUMS.txt
+          replace_asset() {
+            local tag="$1" file="$2" old="$3" expected="$4" next="$5" digest="$6" existing fresh
+            existing=$(gh api "$repo/releases/tags/$tag" | jq -r --arg n "$file" '.assets[]|select(.name==$n)')
+            if [[ $(jq -r .digest <<<"$existing") == "sha256:$digest" ]]; then return; fi
+            test "$(jq -r .id <<<"$existing")" = "$old"
+            test "$(jq -r .digest <<<"$existing")" = "sha256:$expected"
+            fresh=$(gh api "$repo/releases/tags/$tag" | jq -r --arg n "$next" '.assets[]|select(.name==$n)|.id')
+            if [[ -z "$fresh" ]]; then
+              test "$tag" = v5.0.1
+              cp "$file" "$next"
+              gh release upload "$tag" "$next"
+              fresh=$(gh api "$repo/releases/tags/$tag" | jq -r --arg n "$next" '.assets[]|select(.name==$n)|.id')
+            fi
+            test -n "$fresh"
+            test "$(gh api "$root/$fresh" --jq .digest)" = "sha256:$digest"
+            gh api "$root/$fresh" -H 'Accept: application/octet-stream' > "verify-$file"
+            echo "$digest  verify-$file" | sha256sum --check
+            gh api -X PATCH "$root/$old" -f name="previous-$old-$file" --silent
+            if ! gh api -X PATCH "$root/$fresh" -f name="$file" --silent; then
+              gh api -X PATCH "$root/$old" -f name="$file" --silent
+              exit 1
+            fi
+            test "$(gh api "$root/$fresh" --jq .name)" = "$file"
+            test "$(gh api "$root/$fresh" --jq .digest)" = "sha256:$digest"
+            gh api -X DELETE "$root/$old" --silent
+            echo "Verified $tag $file"
+          }
+          replace_asset android-v1.1-preview NanoScreen-Preview.apk 887700003 ac2058740fcdec476df3646c250ded69948743d1ff530f303a85b4224dc888b4 NanoScreen-Preview-1.1.1.apk 5ca3c1048a09a652c306277b69684d48f70e0d50229e00982b8e0821da6f88ca
+          replace_asset v5.0.1 NanoScreen-Windows.zip 887118006 4132bda09923fe12d62cd22b31cde1076fc42f164a8a6567c3022998343975f1 packaged-Windows.zip d97c7f5244f95462dbfb28d5c412a34c37c1892eda7fcc136dc9a02f6becac99
+          replace_asset v5.0.1 NanoScreen_Chrome_3_2_3.zip 887118012 e7b75d1b0d55c7f66695e784fc04bb86ca8e244eaa235da8e920185fc978330c packaged-Chrome.zip ed8b87fd52c21e228e45cef3360e0adee7939c1c0bea1c104d7d711608a835c7
+          replace_asset v5.0.1 SHA256SUMS.txt 887118003 5ac21d4046a0d1bbff21b91dfe96bd19623c85ae91700b766c1d1f2416beec98 packaged-SHA256SUMS.txt bbf0928e6f8dd60d14417db068381efdb4acf4b6904288b3216ef94a80461af5
