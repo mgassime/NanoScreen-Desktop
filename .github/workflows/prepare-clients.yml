@@ -1,0 +1,56 @@
+name: Verify NanoScreen client packages
+on:
+  push:
+    branches: [package-windows-5-0-1]
+    paths: [.github/workflows/prepare-clients.yml]
+permissions:
+  contents: read
+jobs:
+  prepare:
+    if: github.repository == 'mgassime/NanoScreen-Desktop'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    timeout-minutes: 8
+    steps:
+      - name: Assemble signed Android and portable Windows packages and verify before publishing
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          repo="repos/$GITHUB_REPOSITORY"
+          blob() { gh api "$repo/git/blobs/$1" -H 'Accept: application/vnd.github.raw+json' > "$2"; }
+          check() { printf '%s  %s\n' "$1" "$2" | sha256sum --check; }
+          blob 5dc05e50af3f73a256751ab7ea60631f96a28f93 original.zip
+          check 4132bda09923fe12d62cd22b31cde1076fc42f164a8a6567c3022998343975f1 original.zip
+          blob 9478c762f6bd02f8eabc014b0a677d2f27a5d8ee windows.zst
+          check b59d5b4b619062e4ff8736624e246afe326c5d9b4a739fd42e166ddfcee7283d windows.zst
+          zstd -d --patch-from=original.zip windows.zst -o NanoScreen-Windows.zip
+          check d97c7f5244f95462dbfb28d5c412a34c37c1892eda7fcc136dc9a02f6becac99 NanoScreen-Windows.zip
+          unzip -tq NanoScreen-Windows.zip
+          unzip -Z1 NanoScreen-Windows.zip > entries.txt
+          if grep -Eiq '\.(bat|ipynb|py|pyw|map|sqlite3|nsprofile|nsassign|nsteam|db)$' entries.txt; then exit 1; fi
+          base64 -w0 NanoScreen-Windows.zip > archive.b64
+          jq -n --rawfile content archive.b64 '{encoding:"base64",content:$content}' > upload.json
+          actual=$(gh api "$repo/git/blobs" --method POST --input upload.json --jq .sha)
+          test "$actual" = 5bf06fc9b0400d02e68f27375b6333ca6227246d
+          echo "Verified Windows archive $actual"
+          tag=android-v1.1-preview
+          name=NanoScreen-Preview-1.1.1.apk
+          digest=5ca3c1048a09a652c306277b69684d48f70e0d50229e00982b8e0821da6f88ca
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" -p NanoScreen-Preview.apk -O original.apk
+          check ac2058740fcdec476df3646c250ded69948743d1ff530f303a85b4224dc888b4 original.apk
+          blob c31bfccc46a1421ad4327a9dc1bc69d2310a676e android.zst
+          check b20d61e92d13c769aec0cd6dacb81fad0ec0210ed97b53c6c8283b8e0b465dd5 android.zst
+          zstd -d --patch-from=original.apk android.zst -o "$name"
+          check "$digest" "$name"
+          unzip -tq "$name"
+          unzip -p "$name" assets/chaquopy/app.imy > application.zip
+          unzip -Z1 application.zip > modules.txt
+          grep -Fxq 'android_entry.pyc' modules.txt
+          if grep -Eiq '\.(py|pyw|map|ipynb)$' modules.txt; then exit 1; fi
+          if ! gh release view "$tag" -R "$GITHUB_REPOSITORY" --json assets --jq '.assets[].name' | grep -Fxq "$name"; then
+            gh release upload "$tag" "$name" -R "$GITHUB_REPOSITORY"
+          fi
+          gh release download "$tag" -R "$GITHUB_REPOSITORY" -p "$name" -O published.apk
+          check "$digest" published.apk
